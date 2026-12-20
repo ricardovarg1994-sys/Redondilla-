@@ -1,0 +1,2543 @@
+<html><body><meta charset="utf-8"><style>
+.title {
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+body {
+  white-space:break-spaces;
+   word-wrap:break-word;
+ }
+</style><h2 class="title">Index</h2><p></p><div align="left">
+ <span style="font-size:16">&lt;!DOCTYPE&nbsp;html&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&lt;html&nbsp;lang="es"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&lt;head&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;meta&nbsp;charset="UTF-8"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;meta&nbsp;name="viewport"&nbsp;content="width=device-width,&nbsp;initial-scale=1.0,&nbsp;maximum-scale=1.0,&nbsp;user-scalable=no"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;title&gt;Redondilla&nbsp;Diario&lt;/title&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;meta&nbsp;name="theme-color"&nbsp;content="#2563EB"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;link&nbsp;rel="preconnect"&nbsp;href="https://fonts.googleapis.com"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;link&nbsp;rel="preconnect"&nbsp;href="https://fonts.gstatic.com"&nbsp;crossorigin&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;link&nbsp;href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"&nbsp;rel="stylesheet"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;script&nbsp;src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;script&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;tailwind.config&nbsp;=&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;theme:&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;extend:&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;fontFamily:&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;sans:&nbsp;['"Plus&nbsp;Jakarta&nbsp;Sans"',&nbsp;'system-ui',&nbsp;'-apple-system',&nbsp;'sans-serif']</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;},</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;colors:&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;brand:&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;50:&nbsp;'#EFF6FF',</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;100:&nbsp;'#DBEAFE',</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;500:&nbsp;'#3B82F6',</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;600:&nbsp;'#2563EB',</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;700:&nbsp;'#1D4ED8'</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/script&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;style&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;:root&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;--bg:&nbsp;#F6F8FC;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;--surface:&nbsp;#FFFFFF;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;--border:&nbsp;rgba(15,&nbsp;23,&nbsp;42,&nbsp;0.06);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;--shadow-md:&nbsp;0&nbsp;8px&nbsp;24px&nbsp;-4px&nbsp;rgba(15,&nbsp;23,&nbsp;42,&nbsp;0.06),&nbsp;0&nbsp;2px&nbsp;6px&nbsp;rgba(15,&nbsp;23,&nbsp;42,&nbsp;0.02);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;--brand:&nbsp;#2563EB;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;--wa:&nbsp;#10B981;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;*&nbsp;{&nbsp;-webkit-tap-highlight-color:&nbsp;transparent;&nbsp;box-sizing:&nbsp;border-box;&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;body&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background-color:&nbsp;var(--bg);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;color:&nbsp;#0F172A;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;font-family:&nbsp;'Plus&nbsp;Jakarta&nbsp;Sans',&nbsp;system-ui,&nbsp;-apple-system,&nbsp;sans-serif;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;margin:&nbsp;0;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;padding:&nbsp;0;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;overflow-x:&nbsp;hidden;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;.fintech-card&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;var(--surface);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border:&nbsp;1px&nbsp;solid&nbsp;var(--border);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;20px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;box-shadow:&nbsp;var(--shadow-md);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;.fintech-input&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;#F8FAFC;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border:&nbsp;1px&nbsp;solid&nbsp;rgba(15,&nbsp;23,&nbsp;42,&nbsp;0.09);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;14px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;color:&nbsp;#0F172A;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;transition:&nbsp;border-color&nbsp;0.2s,&nbsp;box-shadow&nbsp;0.2s,&nbsp;background-color&nbsp;0.2s;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;.fintech-input:focus&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;outline:&nbsp;none;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;#FFFFFF;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-color:&nbsp;var(--brand);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;box-shadow:&nbsp;0&nbsp;0&nbsp;0&nbsp;3px&nbsp;rgba(37,&nbsp;99,&nbsp;235,&nbsp;0.12);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;.btn-primary&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;linear-gradient(135deg,&nbsp;#2563EB&nbsp;0%,&nbsp;#1D4ED8&nbsp;100%);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;color:&nbsp;#FFFFFF;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;14px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;box-shadow:&nbsp;0&nbsp;6px&nbsp;16px&nbsp;-4px&nbsp;rgba(37,&nbsp;99,&nbsp;235,&nbsp;0.35);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;transition:&nbsp;transform&nbsp;0.12s&nbsp;ease,&nbsp;opacity&nbsp;0.15s&nbsp;ease;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.btn-primary:active&nbsp;{&nbsp;transform:&nbsp;scale(0.98);&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;.btn-secondary&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;#F1F5F9;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;color:&nbsp;#1E293B;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border:&nbsp;1px&nbsp;solid&nbsp;rgba(15,&nbsp;23,&nbsp;42,&nbsp;0.06);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;14px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;transition:&nbsp;background-color&nbsp;0.15s&nbsp;ease,&nbsp;transform&nbsp;0.12s&nbsp;ease;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.btn-secondary:active&nbsp;{&nbsp;transform:&nbsp;scale(0.98);&nbsp;background:&nbsp;#E2E8F0;&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;.btn-wa&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;#10B981;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;color:&nbsp;#FFFFFF;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;14px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;box-shadow:&nbsp;0&nbsp;6px&nbsp;16px&nbsp;-4px&nbsp;rgba(16,&nbsp;185,&nbsp;129,&nbsp;0.32);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;transition:&nbsp;transform&nbsp;0.12s&nbsp;ease,&nbsp;background-color&nbsp;0.15s&nbsp;ease;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.btn-wa:active&nbsp;{&nbsp;transform:&nbsp;scale(0.98);&nbsp;background:&nbsp;#059669;&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;.floating-nav&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;rgba(255,&nbsp;255,&nbsp;255,&nbsp;0.88);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;backdrop-filter:&nbsp;blur(18px);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;-webkit-backdrop-filter:&nbsp;blur(18px);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border:&nbsp;1px&nbsp;solid&nbsp;rgba(255,&nbsp;255,&nbsp;255,&nbsp;0.9);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;box-shadow:&nbsp;0&nbsp;12px&nbsp;32px&nbsp;-6px&nbsp;rgba(15,&nbsp;23,&nbsp;42,&nbsp;0.12),&nbsp;0&nbsp;0&nbsp;0&nbsp;1px&nbsp;rgba(15,&nbsp;23,&nbsp;42,&nbsp;0.04);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;26px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;.nav-item&nbsp;{&nbsp;color:&nbsp;#64748B;&nbsp;transition:&nbsp;all&nbsp;0.2s&nbsp;ease;&nbsp;border-radius:&nbsp;18px;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.nav-item.active&nbsp;{&nbsp;color:&nbsp;#2563EB;&nbsp;background:&nbsp;#EFF6FF;&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;.no-scrollbar::-webkit-scrollbar&nbsp;{&nbsp;display:&nbsp;none;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.no-scrollbar&nbsp;{&nbsp;-ms-overflow-style:&nbsp;none;&nbsp;scrollbar-width:&nbsp;none;&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;.pill-btn&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;font-size:&nbsp;11px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;font-weight:&nbsp;700;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;padding:&nbsp;7px&nbsp;10px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border-radius:&nbsp;12px;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;border:&nbsp;1px&nbsp;solid&nbsp;rgba(15,&nbsp;23,&nbsp;42,&nbsp;0.07);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;background:&nbsp;#F8FAFC;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;color:&nbsp;#475569;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;transition:&nbsp;all&nbsp;0.15s&nbsp;ease;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.pill-btn.active-pago&nbsp;{&nbsp;background:&nbsp;#10B981;&nbsp;color:&nbsp;#FFFFFF;&nbsp;border-color:&nbsp;#10B981;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.pill-btn.active-tarde&nbsp;{&nbsp;background:&nbsp;#F59E0B;&nbsp;color:&nbsp;#FFFFFF;&nbsp;border-color:&nbsp;#F59E0B;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.pill-btn.active-parcial&nbsp;{&nbsp;background:&nbsp;#3B82F6;&nbsp;color:&nbsp;#FFFFFF;&nbsp;border-color:&nbsp;#3B82F6;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.pill-btn.active-falta&nbsp;{&nbsp;background:&nbsp;#EF4444;&nbsp;color:&nbsp;#FFFFFF;&nbsp;border-color:&nbsp;#EF4444;&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;@keyframes&nbsp;toastIn&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;from&nbsp;{&nbsp;opacity:&nbsp;0;&nbsp;transform:&nbsp;translate(-50%,&nbsp;14px);&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;to&nbsp;{&nbsp;opacity:&nbsp;1;&nbsp;transform:&nbsp;translate(-50%,&nbsp;0);&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.toast-anim&nbsp;{&nbsp;animation:&nbsp;toastIn&nbsp;0.22s&nbsp;ease&nbsp;forwards;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/style&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&lt;/head&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&lt;body&nbsp;class="min-h-screen&nbsp;pb-28"&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Top&nbsp;App&nbsp;Bar&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;header&nbsp;class="sticky&nbsp;top-0&nbsp;z-30&nbsp;bg-[#F6F8FC]/85&nbsp;backdrop-blur-md&nbsp;border-b&nbsp;border-slate-900/[0.04]"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="max-w-lg&nbsp;mx-auto&nbsp;px-4&nbsp;py-3.5&nbsp;flex&nbsp;items-center&nbsp;justify-between&nbsp;gap-3"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-center&nbsp;gap-2.5&nbsp;min-w-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="w-9&nbsp;h-9&nbsp;rounded-xl&nbsp;bg-gradient-to-br&nbsp;from-blue-600&nbsp;to-blue-700&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;text-white&nbsp;shadow-sm&nbsp;shrink-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;svg&nbsp;class="w-5&nbsp;h-5"&nbsp;fill="none"&nbsp;stroke="currentColor"&nbsp;stroke-width="2.2"&nbsp;viewBox="0&nbsp;0&nbsp;24&nbsp;24"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;path&nbsp;stroke-linecap="round"&nbsp;stroke-linejoin="round"&nbsp;d="M12&nbsp;8c-1.657&nbsp;0-3&nbsp;.895-3&nbsp;2s1.343&nbsp;2&nbsp;3&nbsp;2&nbsp;3&nbsp;.895&nbsp;3&nbsp;2-1.343&nbsp;2-3&nbsp;2m0-8c1.11&nbsp;0&nbsp;2.08.402&nbsp;2.599&nbsp;1M12&nbsp;8V7m0&nbsp;1v8m0&nbsp;0v1m0-1c-1.11&nbsp;0-2.08-.402-2.599-1M21&nbsp;12a9&nbsp;9&nbsp;0&nbsp;11-18&nbsp;0&nbsp;9&nbsp;9&nbsp;0&nbsp;0118&nbsp;0z"/&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/svg&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="min-w-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h1&nbsp;id="headerTitle"&nbsp;class="text-sm&nbsp;font-extrabold&nbsp;text-slate-900&nbsp;truncate&nbsp;leading-tight"&gt;Redondilla&nbsp;Diario&lt;/h1&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[11px]&nbsp;font-medium&nbsp;text-slate-500"&gt;Matemática&nbsp;exacta&nbsp;en&nbsp;céntimos&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;id="headerPotBadge"&nbsp;class="px-2.5&nbsp;py-1&nbsp;rounded-full&nbsp;bg-blue-50&nbsp;border&nbsp;border-blue-100&nbsp;text-[11px]&nbsp;font-bold&nbsp;text-blue-700&nbsp;shrink-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Pozo:&nbsp;S/&nbsp;0</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/header&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;main&nbsp;class="max-w-lg&nbsp;mx-auto&nbsp;px-4&nbsp;pt-4&nbsp;space-y-4"&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;===================================================&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;PESTAÑA&nbsp;1:&nbsp;INICIO&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;===================================================&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;section&nbsp;id="tab-inicio"&nbsp;class="space-y-4"&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Hero&nbsp;Summary&nbsp;Card&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="fintech-card&nbsp;p-5&nbsp;space-y-4"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-start&nbsp;justify-between&nbsp;gap-3"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[11px]&nbsp;font-bold&nbsp;uppercase&nbsp;tracking-wider&nbsp;text-blue-600"&gt;Resumen&nbsp;del&nbsp;día&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h2&nbsp;id="hero-date-label"&nbsp;class="text-base&nbsp;font-extrabold&nbsp;text-slate-900&nbsp;mt-0.5"&gt;Sin&nbsp;turnos&nbsp;activos&lt;/h2&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;id="hero-turn-badge"&nbsp;class="px-2.5&nbsp;py-1&nbsp;rounded-full&nbsp;bg-slate-100&nbsp;text-[11px]&nbsp;font-bold&nbsp;text-slate-600"&gt;Turno&nbsp;#—&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="bg-blue-50/70&nbsp;border&nbsp;border-blue-100&nbsp;rounded-2xl&nbsp;p-3.5&nbsp;flex&nbsp;items-center&nbsp;justify-between&nbsp;gap-2"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="min-w-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[10px]&nbsp;font-bold&nbsp;uppercase&nbsp;tracking-wider&nbsp;text-blue-600"&gt;Recibe&nbsp;hoy&nbsp;(neto,&nbsp;no&nbsp;paga&nbsp;su&nbsp;cuota)&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;id="hero-recipient"&nbsp;class="text-sm&nbsp;font-extrabold&nbsp;text-slate-900&nbsp;truncate&nbsp;mt-0.5"&gt;Sin&nbsp;asignar&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="switchTab('calendario')"&nbsp;class="px-3&nbsp;py-1.5&nbsp;rounded-xl&nbsp;bg-white&nbsp;border&nbsp;border-blue-100&nbsp;text-[11px]&nbsp;font-bold&nbsp;text-blue-700&nbsp;shadow-sm&nbsp;shrink-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Ver&nbsp;día&nbsp;→</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Balance&nbsp;Validation&nbsp;Banner&nbsp;(Inicio)&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;id="hero-balance-alert"&nbsp;class="hidden&nbsp;rounded-2xl&nbsp;p-3&nbsp;text-xs&nbsp;font-semibold"&gt;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;3&nbsp;Metrics&nbsp;Grid&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-3&nbsp;gap-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="bg-slate-50&nbsp;border&nbsp;border-slate-900/[0.04]&nbsp;rounded-2xl&nbsp;p-3&nbsp;text-center"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[10px]&nbsp;font-semibold&nbsp;text-slate-500"&gt;Meta&nbsp;neta&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;id="metric-meta"&nbsp;class="text-sm&nbsp;font-extrabold&nbsp;text-slate-900&nbsp;mt-0.5"&gt;S/&nbsp;0&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="bg-emerald-50/70&nbsp;border&nbsp;border-emerald-100&nbsp;rounded-2xl&nbsp;p-3&nbsp;text-center"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[10px]&nbsp;font-semibold&nbsp;text-emerald-700"&gt;Recaudado&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;id="metric-recaudado"&nbsp;class="text-sm&nbsp;font-extrabold&nbsp;text-emerald-700&nbsp;mt-0.5"&gt;S/&nbsp;0&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="bg-rose-50/70&nbsp;border&nbsp;border-rose-100&nbsp;rounded-2xl&nbsp;p-3&nbsp;text-center"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[10px]&nbsp;font-semibold&nbsp;text-rose-600"&gt;Faltante&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;id="metric-faltante"&nbsp;class="text-sm&nbsp;font-extrabold&nbsp;text-rose-600&nbsp;mt-0.5"&gt;S/&nbsp;0&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="w-full&nbsp;h-2&nbsp;bg-slate-100&nbsp;rounded-full&nbsp;overflow-hidden"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;id="hero-progress-bar"&nbsp;class="h-full&nbsp;bg-gradient-to-r&nbsp;from-blue-600&nbsp;to-emerald-500&nbsp;rounded-full&nbsp;transition-all&nbsp;duration-300"&nbsp;style="width:&nbsp;0%;"&gt;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;id="hero-progress-text"&nbsp;class="text-[11px]&nbsp;font-medium&nbsp;text-slate-500&nbsp;mt-1.5&nbsp;text-right"&gt;0%&nbsp;cubierto&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Mensaje&nbsp;de&nbsp;la&nbsp;mano&nbsp;(Inicio)&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="fintech-card&nbsp;p-4&nbsp;space-y-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-xs&nbsp;font-bold&nbsp;text-slate-900&nbsp;px-0.5"&gt;Mensaje&nbsp;de&nbsp;la&nbsp;mano&nbsp;de&nbsp;hoy&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-2&nbsp;gap-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="copyHandMessage()"&nbsp;class="btn-primary&nbsp;py-3&nbsp;px-3&nbsp;text-xs&nbsp;font-bold&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;gap-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Copiar&nbsp;mensaje</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;a&nbsp;id="inicio-hand-wa-link"&nbsp;href="#"&nbsp;target="_blank"&nbsp;rel="noopener"&nbsp;class="btn-wa&nbsp;py-3&nbsp;px-3&nbsp;text-xs&nbsp;font-bold&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;gap-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;WhatsApp</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/a&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Resumen&nbsp;del&nbsp;día&nbsp;+&nbsp;Utilidades&nbsp;(Inicio)&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="fintech-card&nbsp;p-4&nbsp;space-y-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-xs&nbsp;font-bold&nbsp;text-slate-900&nbsp;px-0.5"&gt;Resumen&nbsp;del&nbsp;día&nbsp;y&nbsp;utilidades&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-2&nbsp;gap-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="copyDailyReport()"&nbsp;class="btn-primary&nbsp;py-3&nbsp;px-3&nbsp;text-xs&nbsp;font-bold&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;gap-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Copiar&nbsp;resumen</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;a&nbsp;id="inicio-summary-wa-link"&nbsp;href="#"&nbsp;target="_blank"&nbsp;rel="noopener"&nbsp;class="btn-wa&nbsp;py-3&nbsp;px-3&nbsp;text-xs&nbsp;font-bold&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;gap-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;WhatsApp</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/a&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="generatePDF()"&nbsp;class="w-full&nbsp;btn-secondary&nbsp;py-2.5&nbsp;px-3&nbsp;text-xs&nbsp;font-bold&nbsp;text-blue-700&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;gap-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Generar&nbsp;PDF&nbsp;oficial</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-2&nbsp;gap-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="exportJSON()"&nbsp;class="btn-secondary&nbsp;py-2.5&nbsp;px-3&nbsp;text-xs&nbsp;font-semibold&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;gap-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Exportar&nbsp;JSON</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;label&nbsp;class="btn-secondary&nbsp;py-2.5&nbsp;px-3&nbsp;text-xs&nbsp;font-semibold&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;gap-1.5&nbsp;cursor-pointer"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Importar&nbsp;JSON</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="file"&nbsp;id="import-json-input"&nbsp;accept=".json,application/json"&nbsp;class="hidden"&nbsp;onchange="importJSON(event)"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/label&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Config&nbsp;Card&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="fintech-card&nbsp;p-5&nbsp;space-y-3.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h3&nbsp;class="text-sm&nbsp;font-bold&nbsp;text-slate-900"&gt;Configuración&nbsp;de&nbsp;la&nbsp;ronda&lt;/h3&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="space-y-3"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;label&nbsp;class="block&nbsp;text-[11px]&nbsp;font-semibold&nbsp;text-slate-500&nbsp;mb-1"&gt;Nombre&nbsp;de&nbsp;la&nbsp;Redondilla&lt;/label&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="text"&nbsp;id="cfg-nombre"&nbsp;class="w-full&nbsp;fintech-input&nbsp;px-3.5&nbsp;py-2.5&nbsp;text-sm&nbsp;font-medium"&nbsp;placeholder="Ej.&nbsp;Redondilla&nbsp;Diciembre"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;label&nbsp;class="block&nbsp;text-[11px]&nbsp;font-semibold&nbsp;text-slate-500&nbsp;mb-1"&gt;Fecha&nbsp;de&nbsp;inicio&lt;/label&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="date"&nbsp;id="cfg-fecha-inicio"&nbsp;class="w-full&nbsp;fintech-input&nbsp;px-3.5&nbsp;py-2.5&nbsp;text-sm&nbsp;font-medium"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="saveConfig()"&nbsp;class="w-full&nbsp;btn-primary&nbsp;font-semibold&nbsp;py-2.5&nbsp;text-sm"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Guardar&nbsp;configuración</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="pt-3&nbsp;border-t&nbsp;border-slate-100&nbsp;space-y-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-xs&nbsp;font-bold&nbsp;text-slate-800"&gt;Feriados&nbsp;(sin&nbsp;cobro)&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[11px]&nbsp;text-slate-500"&gt;Los&nbsp;domingos&nbsp;siempre&nbsp;se&nbsp;saltan&nbsp;automáticamente.&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;gap-2"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="date"&nbsp;id="holiday-input"&nbsp;class="flex-1&nbsp;fintech-input&nbsp;px-3&nbsp;py-2&nbsp;text-xs&nbsp;font-medium"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="addHoliday()"&nbsp;class="btn-secondary&nbsp;px-4&nbsp;py-2&nbsp;text-xs&nbsp;font-bold&nbsp;text-blue-700"&gt;+&nbsp;Agregar&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;id="holidays-list"&nbsp;class="flex&nbsp;flex-wrap&nbsp;gap-1.5"&gt;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Rules&nbsp;Card&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="fintech-card&nbsp;p-5&nbsp;space-y-3.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-center&nbsp;justify-between&nbsp;gap-2"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h3&nbsp;class="text-sm&nbsp;font-bold&nbsp;text-slate-900"&gt;Reglas&nbsp;de&nbsp;la&nbsp;Redondilla&lt;/h3&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[11px]&nbsp;text-slate-500&nbsp;mt-0.5"&gt;Edita&nbsp;las&nbsp;reglas&nbsp;y&nbsp;envíalas&nbsp;directo&nbsp;al&nbsp;grupo.&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="text-[10px]&nbsp;font-bold&nbsp;text-emerald-700&nbsp;bg-emerald-50&nbsp;px-2&nbsp;py-0.5&nbsp;rounded-full&nbsp;shrink-0"&gt;WhatsApp&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;textarea&nbsp;id="cfg-reglas"&nbsp;rows="6"&nbsp;oninput="saveRulesLive(this.value)"&nbsp;class="w-full&nbsp;fintech-input&nbsp;px-3.5&nbsp;py-2.5&nbsp;text-xs&nbsp;leading-relaxed&nbsp;resize-none"&nbsp;placeholder="Escribe&nbsp;las&nbsp;reglas..."&gt;&lt;/textarea&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-2&nbsp;gap-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="copyRules()"&nbsp;class="btn-primary&nbsp;font-bold&nbsp;py-2.5&nbsp;px-3&nbsp;text-xs"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Copiar&nbsp;reglas</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;a&nbsp;id="rules-wa-link"&nbsp;href="#"&nbsp;target="_blank"&nbsp;rel="noopener"&nbsp;class="btn-wa&nbsp;font-bold&nbsp;py-2.5&nbsp;px-3&nbsp;text-xs&nbsp;flex&nbsp;items-center&nbsp;justify-center"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;WhatsApp</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/a&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;History&nbsp;Card&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="fintech-card&nbsp;p-5&nbsp;space-y-3.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-center&nbsp;justify-between"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h3&nbsp;class="text-sm&nbsp;font-bold&nbsp;text-slate-900"&gt;Historial&nbsp;de&nbsp;Redondillas&lt;/h3&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[11px]&nbsp;text-slate-500&nbsp;mt-0.5"&gt;Archiva&nbsp;la&nbsp;ronda&nbsp;al&nbsp;terminar&nbsp;para&nbsp;tu&nbsp;registro.&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;id="history-count"&nbsp;class="text-[11px]&nbsp;font-bold&nbsp;text-slate-600&nbsp;bg-slate-100&nbsp;px-2.5&nbsp;py-0.5&nbsp;rounded-full"&gt;0&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="archiveCurrentRedondilla()"&nbsp;class="w-full&nbsp;btn-secondary&nbsp;font-bold&nbsp;py-2.5&nbsp;px-4&nbsp;text-xs"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Cerrar&nbsp;y&nbsp;guardar&nbsp;en&nbsp;historial</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;id="history-list"&nbsp;class="space-y-2.5"&gt;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Sample&nbsp;Data&nbsp;Card&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="fintech-card&nbsp;p-4"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="loadSampleData()"&nbsp;class="w-full&nbsp;btn-secondary&nbsp;font-semibold&nbsp;py-2.5&nbsp;text-xs&nbsp;text-slate-700"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Cargar&nbsp;datos&nbsp;de&nbsp;ejemplo&nbsp;(pozo&nbsp;S/&nbsp;1,200)</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/section&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;===================================================&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;PESTAÑA&nbsp;2:&nbsp;JUGADORES&nbsp;Y&nbsp;SORTEO&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;===================================================&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;section&nbsp;id="tab-jugadores"&nbsp;class="hidden&nbsp;space-y-4"&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="fintech-card&nbsp;p-5&nbsp;space-y-3.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-center&nbsp;justify-between"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h2&nbsp;id="form-player-title"&nbsp;class="text-sm&nbsp;font-bold&nbsp;text-slate-900"&gt;Nuevo&nbsp;Participante&lt;/h2&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;id="btn-cancel-edit"&nbsp;onclick="cancelEditPlayer()"&nbsp;class="hidden&nbsp;text-xs&nbsp;font-semibold&nbsp;text-rose-500"&gt;Cancelar&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="hidden"&nbsp;id="player-edit-id"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="space-y-3"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;label&nbsp;class="block&nbsp;text-[11px]&nbsp;font-semibold&nbsp;text-slate-500&nbsp;mb-1"&gt;Nombre&nbsp;/&nbsp;apodo&nbsp;en&nbsp;el&nbsp;grupo&nbsp;*&lt;/label&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="text"&nbsp;id="player-name"&nbsp;class="w-full&nbsp;fintech-input&nbsp;px-3.5&nbsp;py-2.5&nbsp;text-sm"&nbsp;placeholder="Ej.&nbsp;Luis&nbsp;Elías"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-2&nbsp;gap-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;label&nbsp;class="block&nbsp;text-[11px]&nbsp;font-semibold&nbsp;text-slate-500&nbsp;mb-1"&gt;WhatsApp&lt;/label&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="tel"&nbsp;id="player-phone"&nbsp;class="w-full&nbsp;fintech-input&nbsp;px-3.5&nbsp;py-2.5&nbsp;text-sm"&nbsp;placeholder="51999888777"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;label&nbsp;class="block&nbsp;text-[11px]&nbsp;font-semibold&nbsp;text-slate-500&nbsp;mb-1"&gt;Monto&nbsp;diario&nbsp;(S/)&nbsp;*&lt;/label&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="number"&nbsp;id="player-monto"&nbsp;min="1"&nbsp;step="0.01"&nbsp;class="w-full&nbsp;fintech-input&nbsp;px-3.5&nbsp;py-2.5&nbsp;text-sm"&nbsp;placeholder="100"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="pt-1&nbsp;border-t&nbsp;border-slate-100&nbsp;space-y-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[11px]&nbsp;font-bold&nbsp;text-slate-600"&gt;Datos&nbsp;para&nbsp;recibir&nbsp;su&nbsp;mano&nbsp;(Yape&nbsp;/&nbsp;Plin&nbsp;/&nbsp;Banco)&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-2&nbsp;gap-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;label&nbsp;class="block&nbsp;text-[11px]&nbsp;font-semibold&nbsp;text-slate-500&nbsp;mb-1"&gt;Método&nbsp;/&nbsp;Banco&lt;/label&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;select&nbsp;id="player-metodo"&nbsp;class="w-full&nbsp;fintech-input&nbsp;px-3&nbsp;py-2.5&nbsp;text-sm"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;option&nbsp;value="Yape"&gt;Yape&lt;/option&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;option&nbsp;value="Plin"&gt;Plin&lt;/option&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;option&nbsp;value="Yape&nbsp;/&nbsp;Plin"&gt;Yape&nbsp;/&nbsp;Plin&lt;/option&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;option&nbsp;value="BCP"&gt;BCP&lt;/option&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;option&nbsp;value="Interbank"&gt;Interbank&lt;/option&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;option&nbsp;value="BBVA"&gt;BBVA&lt;/option&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;option&nbsp;value="Scotiabank"&gt;Scotiabank&lt;/option&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;option&nbsp;value="Otro&nbsp;banco&nbsp;/&nbsp;CCI"&gt;Otro&nbsp;banco&nbsp;/&nbsp;CCI&lt;/option&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/select&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;label&nbsp;class="block&nbsp;text-[11px]&nbsp;font-semibold&nbsp;text-slate-500&nbsp;mb-1"&gt;Número&nbsp;/&nbsp;Cuenta&nbsp;/&nbsp;CCI&lt;/label&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="text"&nbsp;id="player-cuenta"&nbsp;class="w-full&nbsp;fintech-input&nbsp;px-3&nbsp;py-2.5&nbsp;text-sm"&nbsp;placeholder="999888777&nbsp;o&nbsp;CCI"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;label&nbsp;class="block&nbsp;text-[11px]&nbsp;font-semibold&nbsp;text-slate-500&nbsp;mb-1"&gt;Titular&nbsp;de&nbsp;la&nbsp;cuenta&lt;/label&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="text"&nbsp;id="player-titular"&nbsp;class="w-full&nbsp;fintech-input&nbsp;px-3.5&nbsp;py-2.5&nbsp;text-sm"&nbsp;placeholder="Nombre&nbsp;real&nbsp;que&nbsp;sale&nbsp;en&nbsp;Yape&nbsp;/&nbsp;Plin&nbsp;/&nbsp;Banco"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;id="btn-save-player"&nbsp;onclick="savePlayer()"&nbsp;class="w-full&nbsp;btn-primary&nbsp;font-bold&nbsp;py-3&nbsp;text-sm"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;+&nbsp;Agregar&nbsp;Participante</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="fintech-card&nbsp;p-5&nbsp;space-y-3"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-center&nbsp;justify-between"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h3&nbsp;class="text-sm&nbsp;font-bold&nbsp;text-slate-900"&gt;Participantes&nbsp;(&lt;span&nbsp;id="players-count"&gt;0&lt;/span&gt;)&lt;/h3&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;id="players-total-pot"&nbsp;class="text-[11px]&nbsp;font-bold&nbsp;text-blue-700&nbsp;bg-blue-50&nbsp;px-2.5&nbsp;py-1&nbsp;rounded-full"&gt;Pozo:&nbsp;S/&nbsp;0&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;id="players-list"&nbsp;class="space-y-2"&gt;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="fintech-card&nbsp;p-5&nbsp;space-y-3.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h3&nbsp;class="text-sm&nbsp;font-bold&nbsp;text-slate-900"&gt;Sorteo&nbsp;y&nbsp;Turnos&lt;/h3&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[11px]&nbsp;text-slate-500&nbsp;mt-0.5"&gt;Al&nbsp;asignar&nbsp;un&nbsp;cupo&nbsp;exacto,&nbsp;desaparece&nbsp;de&nbsp;los&nbsp;demás&nbsp;selectores.&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-2&nbsp;gap-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="randomizeTurns()"&nbsp;class="btn-primary&nbsp;py-2.5&nbsp;px-3&nbsp;text-xs&nbsp;font-bold&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;gap-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Sortear&nbsp;aleatorios</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="generatePDF()"&nbsp;class="btn-secondary&nbsp;py-2.5&nbsp;px-3&nbsp;text-xs&nbsp;font-bold&nbsp;text-blue-700&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;gap-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Generar&nbsp;PDF</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;id="turns-list"&nbsp;class="space-y-2.5"&gt;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/section&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;===================================================&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;PESTAÑA&nbsp;3:&nbsp;CALENDARIO&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;===================================================&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;section&nbsp;id="tab-calendario"&nbsp;class="hidden&nbsp;space-y-4"&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="fintech-card&nbsp;p-4&nbsp;space-y-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-center&nbsp;justify-between"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h2&nbsp;class="text-sm&nbsp;font-bold&nbsp;text-slate-900"&gt;Fechas&nbsp;de&nbsp;cobro&lt;/h2&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="text-[10px]&nbsp;font-semibold&nbsp;text-slate-500"&gt;Sin&nbsp;domingos&nbsp;ni&nbsp;feriados&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;id="calendar-dates"&nbsp;class="flex&nbsp;gap-2&nbsp;overflow-x-auto&nbsp;no-scrollbar&nbsp;pb-1"&gt;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Selected&nbsp;Day&nbsp;Header&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="fintech-card&nbsp;p-5&nbsp;space-y-3"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-start&nbsp;justify-between&nbsp;gap-3"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="min-w-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;id="cal-day-label"&nbsp;class="text-[11px]&nbsp;font-bold&nbsp;uppercase&nbsp;tracking-wider&nbsp;text-blue-600"&gt;Selecciona&nbsp;una&nbsp;fecha&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h3&nbsp;id="cal-recipient-name"&nbsp;class="text-lg&nbsp;font-extrabold&nbsp;text-slate-900&nbsp;truncate&nbsp;mt-0.5"&gt;—&lt;/h3&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;id="cal-net-note"&nbsp;class="text-[11px]&nbsp;font-medium&nbsp;text-slate-500&nbsp;mt-0.5"&gt;&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="text-right&nbsp;shrink-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[10px]&nbsp;font-semibold&nbsp;text-slate-500"&gt;Neto&nbsp;a&nbsp;recibir&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;id="cal-pot-total"&nbsp;class="text-base&nbsp;font-extrabold&nbsp;text-blue-700"&gt;S/&nbsp;0&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Visual&nbsp;Balance&nbsp;Validation&nbsp;Banner&nbsp;(Calendario)&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;id="cal-balance-alert"&nbsp;class="hidden&nbsp;rounded-2xl&nbsp;p-3&nbsp;text-xs&nbsp;font-semibold"&gt;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-center&nbsp;justify-between&nbsp;text-xs&nbsp;pt-2&nbsp;border-t&nbsp;border-slate-100"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="font-semibold&nbsp;text-emerald-700"&nbsp;id="cal-collected-label"&gt;Recaudado:&nbsp;S/&nbsp;0&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="font-semibold&nbsp;text-rose-600"&nbsp;id="cal-missing-label"&gt;Falta:&nbsp;S/&nbsp;0&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-2&nbsp;gap-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="copyDailyReport()"&nbsp;class="btn-primary&nbsp;py-2.5&nbsp;px-3&nbsp;text-xs&nbsp;font-bold&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;gap-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Copiar&nbsp;resumen</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;a&nbsp;id="cal-summary-wa-link"&nbsp;href="#"&nbsp;target="_blank"&nbsp;rel="noopener"&nbsp;class="btn-wa&nbsp;py-2.5&nbsp;px-3&nbsp;text-xs&nbsp;font-bold&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;gap-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;WhatsApp</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/a&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Daily&nbsp;Hand&nbsp;Message&nbsp;Preview&nbsp;&amp;&nbsp;Quick&nbsp;Edit&nbsp;Card&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;id="cal-hand-msg-card"&nbsp;class="fintech-card&nbsp;p-5&nbsp;space-y-3"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-center&nbsp;justify-between&nbsp;gap-2"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h3&nbsp;class="text-sm&nbsp;font-bold&nbsp;text-slate-900"&gt;Mensaje&nbsp;de&nbsp;la&nbsp;mano&lt;/h3&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[11px]&nbsp;text-slate-500&nbsp;mt-0.5"&gt;Listo&nbsp;para&nbsp;enviar&nbsp;al&nbsp;grupo&nbsp;con&nbsp;los&nbsp;datos&nbsp;de&nbsp;pago.&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="toggleHandEditPanel()"&nbsp;class="text-[11px]&nbsp;font-bold&nbsp;text-blue-600&nbsp;bg-blue-50&nbsp;px-2.5&nbsp;py-1&nbsp;rounded-full&nbsp;shrink-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Editar&nbsp;datos</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;id="cal-hand-edit-panel"&nbsp;class="hidden&nbsp;space-y-2.5&nbsp;pt-2&nbsp;border-t&nbsp;border-slate-100"&gt;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;pre&nbsp;id="cal-hand-msg-preview"&nbsp;class="whitespace-pre-wrap&nbsp;font-sans&nbsp;text-xs&nbsp;leading-relaxed&nbsp;bg-slate-50&nbsp;border&nbsp;border-slate-200/70&nbsp;rounded-2xl&nbsp;p-3.5&nbsp;text-slate-700"&gt;&lt;/pre&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-2&nbsp;gap-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="copyHandMessage()"&nbsp;class="btn-primary&nbsp;py-2.5&nbsp;px-3&nbsp;text-xs&nbsp;font-bold&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;gap-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Copiar&nbsp;mensaje</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;a&nbsp;id="cal-hand-wa-link"&nbsp;href="#"&nbsp;target="_blank"&nbsp;rel="noopener"&nbsp;class="btn-wa&nbsp;py-2.5&nbsp;px-3&nbsp;text-xs&nbsp;font-bold&nbsp;flex&nbsp;items-center&nbsp;justify-center&nbsp;gap-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;WhatsApp</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/a&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Daily&nbsp;Participants&nbsp;Checklist&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;id="cal-participants-list"&nbsp;class="space-y-3"&gt;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/section&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/main&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Floating&nbsp;Bottom&nbsp;Navigation&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;nav&nbsp;class="fixed&nbsp;bottom-4&nbsp;left-1/2&nbsp;-translate-x-1/2&nbsp;z-40&nbsp;w-[calc(100%-2rem)]&nbsp;max-w-sm&nbsp;floating-nav&nbsp;p-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-3&nbsp;gap-1"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="switchTab('inicio')"&nbsp;id="nav-inicio"&nbsp;class="nav-item&nbsp;active&nbsp;py-2.5&nbsp;px-2&nbsp;flex&nbsp;flex-col&nbsp;items-center&nbsp;gap-1"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;svg&nbsp;class="w-5&nbsp;h-5"&nbsp;fill="none"&nbsp;stroke="currentColor"&nbsp;stroke-width="2.1"&nbsp;viewBox="0&nbsp;0&nbsp;24&nbsp;24"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;path&nbsp;stroke-linecap="round"&nbsp;stroke-linejoin="round"&nbsp;d="M3&nbsp;12l2-2m0&nbsp;0l7-7&nbsp;7&nbsp;7M5&nbsp;10v10a1&nbsp;1&nbsp;0&nbsp;001&nbsp;1h3m10-11l2&nbsp;2m-2-2v10a1&nbsp;1&nbsp;0&nbsp;01-1&nbsp;1h-3m-6&nbsp;0a1&nbsp;1&nbsp;0&nbsp;001-1v-4a1&nbsp;1&nbsp;0&nbsp;011-1h2a1&nbsp;1&nbsp;0&nbsp;011&nbsp;1v4a1&nbsp;1&nbsp;0&nbsp;001&nbsp;1m-6&nbsp;0h6"/&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/svg&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="text-[10px]&nbsp;font-bold"&gt;Inicio&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="switchTab('jugadores')"&nbsp;id="nav-jugadores"&nbsp;class="nav-item&nbsp;py-2.5&nbsp;px-2&nbsp;flex&nbsp;flex-col&nbsp;items-center&nbsp;gap-1"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;svg&nbsp;class="w-5&nbsp;h-5"&nbsp;fill="none"&nbsp;stroke="currentColor"&nbsp;stroke-width="2.1"&nbsp;viewBox="0&nbsp;0&nbsp;24&nbsp;24"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;path&nbsp;stroke-linecap="round"&nbsp;stroke-linejoin="round"&nbsp;d="M17&nbsp;20h5v-2a3&nbsp;3&nbsp;0&nbsp;00-5.356-1.857M17&nbsp;20H7m10&nbsp;0v-2c0-.656-.126-1.283-.356-1.857M7&nbsp;20H2v-2a3&nbsp;3&nbsp;0&nbsp;015.356-1.857M7&nbsp;20v-2c0-.656.126-1.283.356-1.857m0&nbsp;0a5.002&nbsp;5.002&nbsp;0&nbsp;019.288&nbsp;0M15&nbsp;7a3&nbsp;3&nbsp;0&nbsp;11-6&nbsp;0&nbsp;3&nbsp;3&nbsp;0&nbsp;016&nbsp;0z"/&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/svg&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="text-[10px]&nbsp;font-bold"&gt;Jugadores&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="switchTab('calendario')"&nbsp;id="nav-calendario"&nbsp;class="nav-item&nbsp;py-2.5&nbsp;px-2&nbsp;flex&nbsp;flex-col&nbsp;items-center&nbsp;gap-1"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;svg&nbsp;class="w-5&nbsp;h-5"&nbsp;fill="none"&nbsp;stroke="currentColor"&nbsp;stroke-width="2.1"&nbsp;viewBox="0&nbsp;0&nbsp;24&nbsp;24"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;path&nbsp;stroke-linecap="round"&nbsp;stroke-linejoin="round"&nbsp;d="M8&nbsp;7V3m8&nbsp;4V3m-9&nbsp;8h10M5&nbsp;21h14a2&nbsp;2&nbsp;0&nbsp;002-2V7a2&nbsp;2&nbsp;0&nbsp;00-2-2H5a2&nbsp;2&nbsp;0&nbsp;00-2&nbsp;2v12a2&nbsp;2&nbsp;0&nbsp;002&nbsp;2z"/&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/svg&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="text-[10px]&nbsp;font-bold"&gt;Calendario&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/nav&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!--&nbsp;Toast&nbsp;--&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;id="toast"&nbsp;class="fixed&nbsp;bottom-24&nbsp;left-1/2&nbsp;-translate-x-1/2&nbsp;z-50&nbsp;hidden&nbsp;px-4&nbsp;py-2.5&nbsp;rounded-full&nbsp;bg-slate-900&nbsp;text-white&nbsp;text-xs&nbsp;font-semibold&nbsp;shadow-xl&nbsp;toast-anim&nbsp;whitespace-nowrap"&gt;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;script&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;MENSAJES&nbsp;DE&nbsp;WHATSAPP&nbsp;(ESTILO&nbsp;MINIMALISTA&nbsp;Y&nbsp;PROFESIONAL)</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;buildDailyReportText(dateIso)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;ensureTurnsLength();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;dates&nbsp;=&nbsp;generateBusinessDates(state.turns.length);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!dates.length)&nbsp;return&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;targetDate&nbsp;=&nbsp;(dateIso&nbsp;&amp;&amp;&nbsp;dates.includes(dateIso))&nbsp;?&nbsp;dateIso&nbsp;:&nbsp;dates[0];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;calc&nbsp;=&nbsp;getDayCalculation(targetDate);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;dayPayments&nbsp;=&nbsp;state.payments[targetDate]&nbsp;||&nbsp;{};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;totalManos&nbsp;=&nbsp;dates.length;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;lines&nbsp;=&nbsp;[</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`*${state.config.nombre.toUpperCase()}&nbsp;—&nbsp;RESUMEN*`,</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`Mano&nbsp;${calc.idx&nbsp;+&nbsp;1}/${totalManos}&nbsp;·&nbsp;${formatDateNice(targetDate)}`,</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`Pozo&nbsp;${formatMoneyFromCents(calc.totalPotCents)}&nbsp;·&nbsp;Neto&nbsp;\`${formatMoneyFromCents(calc.netTotalCents)}\``,</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`Recaudado&nbsp;\`${formatMoneyFromCents(calc.recaudadoCents)}\`&nbsp;·&nbsp;Falta&nbsp;\`${formatMoneyFromCents(calc.faltaCents)}\``</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;];</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(calc.isShared&nbsp;&amp;&amp;&nbsp;calc.shares.length&nbsp;===&nbsp;2)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`_Quien&nbsp;recibe&nbsp;no&nbsp;paga&nbsp;su&nbsp;cuota_`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;calc.shares.forEach((sh,&nbsp;i)&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!sh.player)&nbsp;return;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;entries&nbsp;=&nbsp;[];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;let&nbsp;groupTotalAssignedCents&nbsp;=&nbsp;0;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;let&nbsp;groupRecCents&nbsp;=&nbsp;0;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;calc.payers.forEach(item&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;allocs&nbsp;=&nbsp;calc.allocations[item.player.id]&nbsp;||&nbsp;[];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;found&nbsp;=&nbsp;allocs.find(a&nbsp;=&gt;&nbsp;a.targetId&nbsp;===&nbsp;sh.player.id);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!found)&nbsp;return;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;groupTotalAssignedCents&nbsp;+=&nbsp;found.amountCents;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;rec&nbsp;=&nbsp;dayPayments[item.player.id]&nbsp;||&nbsp;{&nbsp;status:&nbsp;'falta',&nbsp;note:&nbsp;''&nbsp;};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;paidTotalCents&nbsp;=&nbsp;getPaidCentsForRecord(rec,&nbsp;item.dueTodayCents);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;paidPortionCents&nbsp;=&nbsp;item.dueTodayCents&nbsp;&gt;&nbsp;0&nbsp;?&nbsp;Math.round((paidTotalCents&nbsp;*&nbsp;found.amountCents)&nbsp;/&nbsp;item.dueTodayCents)&nbsp;:&nbsp;0;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;groupRecCents&nbsp;+=&nbsp;paidPortionCents;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;statusTag&nbsp;=&nbsp;rec.status&nbsp;===&nbsp;'pago'&nbsp;?&nbsp;'✅'&nbsp;:&nbsp;rec.status&nbsp;===&nbsp;'tarde'&nbsp;?&nbsp;'🕒'&nbsp;:&nbsp;rec.status&nbsp;===&nbsp;'parcial'&nbsp;?&nbsp;'🔵'&nbsp;:&nbsp;'⏳';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;splitLabel&nbsp;=&nbsp;allocs.length&nbsp;&gt;&nbsp;1&nbsp;?&nbsp;`&nbsp;(de&nbsp;${formatMoneyFromCents(item.dueTodayCents)})`&nbsp;:&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;nota&nbsp;=&nbsp;rec.note&nbsp;?&nbsp;`&nbsp;·&nbsp;_${rec.note}_`&nbsp;:&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;entries.push(`${statusTag}&nbsp;${item.player.name}&nbsp;—&nbsp;\`${formatMoneyFromCents(found.amountCents)}\`${splitLabel}${nota}`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;});</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(``);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`*0${i&nbsp;+&nbsp;1}&nbsp;·&nbsp;${sh.player.name}*&nbsp;—&nbsp;\`${formatMoneyFromCents(sh.netTargetCents)}\``);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`Recaudado:&nbsp;\`${formatMoneyFromCents(groupRecCents)}\`&nbsp;/&nbsp;\`${formatMoneyFromCents(groupTotalAssignedCents)}\``);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(...entries);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;});</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}&nbsp;else&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;alDia&nbsp;=&nbsp;[],&nbsp;tarde&nbsp;=&nbsp;[],&nbsp;parciales&nbsp;=&nbsp;[],&nbsp;pendientes&nbsp;=&nbsp;[];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;calc.payers.forEach(item&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;p&nbsp;=&nbsp;item.player;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;rec&nbsp;=&nbsp;dayPayments[p.id]&nbsp;||&nbsp;{&nbsp;status:&nbsp;'falta',&nbsp;note:&nbsp;''&nbsp;};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;paidCents&nbsp;=&nbsp;getPaidCentsForRecord(rec,&nbsp;item.dueTodayCents);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;nota&nbsp;=&nbsp;rec.note&nbsp;?&nbsp;`&nbsp;·&nbsp;_${rec.note}_`&nbsp;:&nbsp;'';</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(rec.status&nbsp;===&nbsp;'pago')&nbsp;alDia.push(`•&nbsp;${p.name}&nbsp;—&nbsp;\`${formatMoneyFromCents(paidCents)}\`${nota}`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;else&nbsp;if&nbsp;(rec.status&nbsp;===&nbsp;'tarde')&nbsp;tarde.push(`•&nbsp;${p.name}&nbsp;—&nbsp;\`${formatMoneyFromCents(paidCents)}\`${nota}`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;else&nbsp;if&nbsp;(rec.status&nbsp;===&nbsp;'parcial')&nbsp;parciales.push(`•&nbsp;${p.name}&nbsp;—&nbsp;\`${formatMoneyFromCents(paidCents)}\`&nbsp;(falta&nbsp;${formatMoneyFromCents(Math.max(0,&nbsp;item.dueTodayCents&nbsp;-&nbsp;paidCents))})${nota}`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;else&nbsp;pendientes.push(`•&nbsp;${p.name}&nbsp;—&nbsp;\`${formatMoneyFromCents(item.dueTodayCents)}\`${nota}`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;});</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`Recibe:&nbsp;*${calc.turnInfo.title}*`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(alDia.length)&nbsp;lines.push(``,&nbsp;`*Al&nbsp;día&nbsp;(${alDia.length})*`,&nbsp;...alDia);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(tarde.length)&nbsp;lines.push(``,&nbsp;`*Tarde&nbsp;(${tarde.length})*`,&nbsp;...tarde);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(parciales.length)&nbsp;lines.push(``,&nbsp;`*Parciales&nbsp;(${parciales.length})*`,&nbsp;...parciales);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(pendientes.length)&nbsp;lines.push(``,&nbsp;`*Pendientes&nbsp;(${pendientes.length})*`,&nbsp;...pendientes);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;return&nbsp;lines.join('\n');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;copyDailyReport()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;text&nbsp;=&nbsp;buildDailyReportText(state.selectedDate);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!text)&nbsp;return&nbsp;showToast('No&nbsp;hay&nbsp;turnos&nbsp;para&nbsp;reportar');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;copyTextFallback(text,&nbsp;'Resumen&nbsp;copiado&nbsp;para&nbsp;WhatsApp');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;buildHandMessageForDate(dateIso)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;ensureTurnsLength();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;dates&nbsp;=&nbsp;generateBusinessDates(state.turns.length);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!dates.length)&nbsp;return&nbsp;{&nbsp;text:&nbsp;'Agrega&nbsp;participantes&nbsp;para&nbsp;generar&nbsp;el&nbsp;mensaje&nbsp;de&nbsp;la&nbsp;mano.',&nbsp;slots:&nbsp;[]&nbsp;};</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;targetDate&nbsp;=&nbsp;(dateIso&nbsp;&amp;&amp;&nbsp;dates.includes(dateIso))&nbsp;?&nbsp;dateIso&nbsp;:&nbsp;dates[0];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;calc&nbsp;=&nbsp;getDayCalculation(targetDate);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;totalManos&nbsp;=&nbsp;dates.length;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;lines&nbsp;=&nbsp;[</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`*${state.config.nombre.toUpperCase()}*`,</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`Mano&nbsp;${calc.idx&nbsp;+&nbsp;1}/${totalManos}&nbsp;·&nbsp;${formatDateNice(targetDate)}`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;];</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!calc.turnInfo.slots.length)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`Pozo&nbsp;${formatMoneyFromCents(calc.totalPotCents)}&nbsp;·&nbsp;Neto&nbsp;\`${formatMoneyFromCents(calc.netTotalCents)}\``);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`_Quien&nbsp;recibe&nbsp;no&nbsp;paga&nbsp;su&nbsp;cuota_`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(``);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`Beneficiario&nbsp;por&nbsp;asignar&nbsp;en&nbsp;la&nbsp;pestaña&nbsp;Jugadores.`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return&nbsp;{&nbsp;text:&nbsp;lines.join('\n'),&nbsp;slots:&nbsp;[]&nbsp;};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!calc.isShared)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;sh&nbsp;=&nbsp;calc.shares[0];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;p&nbsp;=&nbsp;sh?.player;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`Pozo&nbsp;${formatMoneyFromCents(calc.totalPotCents)}&nbsp;·&nbsp;Neto&nbsp;\`${formatMoneyFromCents(calc.netTotalCents)}\``);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`_Quien&nbsp;recibe&nbsp;no&nbsp;paga&nbsp;su&nbsp;cuota_`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(``);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`*Recibe&nbsp;·&nbsp;${p&nbsp;?&nbsp;p.name&nbsp;:&nbsp;calc.turnInfo.title}*`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(p&nbsp;&amp;&amp;&nbsp;(p.cuenta&nbsp;||&nbsp;p.phone&nbsp;||&nbsp;p.titular))&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;titularTxt&nbsp;=&nbsp;p.titular&nbsp;?&nbsp;`&nbsp;·&nbsp;${p.titular}`&nbsp;:&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`${p.metodoPago&nbsp;||&nbsp;'Yape&nbsp;/&nbsp;Plin'}:&nbsp;\`${p.cuenta&nbsp;||&nbsp;p.phone}\`${titularTxt}`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}&nbsp;else&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`_Sin&nbsp;datos&nbsp;de&nbsp;pago&nbsp;registrados._`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;aportan&nbsp;=&nbsp;calc.payers.map(item&nbsp;=&gt;&nbsp;`•&nbsp;${item.player.name}&nbsp;—&nbsp;\`${formatMoneyFromCents(item.dueTodayCents)}\``);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(aportan.length)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(``);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`*Aportan*`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(...aportan);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}&nbsp;else&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`Pozo&nbsp;${formatMoneyFromCents(calc.totalPotCents)}&nbsp;·&nbsp;Neto&nbsp;${formatMoneyFromCents(calc.netTotalCents)}&nbsp;(${formatMoneyFromCents(calc.shares[0].netTargetCents)}&nbsp;c/u)`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`_Quien&nbsp;recibe&nbsp;no&nbsp;paga&nbsp;su&nbsp;cuota_`);</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;calc.shares.forEach((sh,&nbsp;i)&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;p&nbsp;=&nbsp;sh.player;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;groupEntries&nbsp;=&nbsp;[];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;calc.payers.forEach(item&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;allocs&nbsp;=&nbsp;calc.allocations[item.player.id]&nbsp;||&nbsp;[];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;found&nbsp;=&nbsp;allocs.find(a&nbsp;=&gt;&nbsp;a.targetId&nbsp;===&nbsp;p?.id);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!found)&nbsp;return;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;splitNote&nbsp;=&nbsp;allocs.length&nbsp;&gt;&nbsp;1&nbsp;?&nbsp;`&nbsp;(de&nbsp;${formatMoneyFromCents(item.dueTodayCents)})`&nbsp;:&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;groupEntries.push(`•&nbsp;${item.player.name}&nbsp;—&nbsp;\`${formatMoneyFromCents(found.amountCents)}\`${splitNote}`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;});</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(``);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`*0${i&nbsp;+&nbsp;1}&nbsp;·&nbsp;${p&nbsp;?&nbsp;p.name&nbsp;:&nbsp;'—'}*&nbsp;—&nbsp;\`${formatMoneyFromCents(sh.netTargetCents)}\``);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(p&nbsp;&amp;&amp;&nbsp;(p.cuenta&nbsp;||&nbsp;p.phone&nbsp;||&nbsp;p.titular))&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;titularTxt&nbsp;=&nbsp;p.titular&nbsp;?&nbsp;`&nbsp;·&nbsp;${p.titular}`&nbsp;:&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`${p.metodoPago&nbsp;||&nbsp;'Yape&nbsp;/&nbsp;Plin'}:&nbsp;\`${p.cuenta&nbsp;||&nbsp;p.phone}\`${titularTxt}`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}&nbsp;else&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`_Sin&nbsp;datos&nbsp;de&nbsp;pago&nbsp;registrados._`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(groupEntries.length)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(...groupEntries);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}&nbsp;else&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`•&nbsp;_Por&nbsp;asignar_`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;});</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(``);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lines.push(`Captura&nbsp;al&nbsp;grupo&nbsp;al&nbsp;completar.`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return&nbsp;{&nbsp;text:&nbsp;lines.join('\n'),&nbsp;slots:&nbsp;calc.turnInfo.slots&nbsp;};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;copyHandMessage()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;built&nbsp;=&nbsp;buildHandMessageForDate(state.selectedDate);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;copyTextFallback(built.text,&nbsp;'Mensaje&nbsp;de&nbsp;la&nbsp;mano&nbsp;copiado');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;toggleHandEditPanel()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;panel&nbsp;=&nbsp;document.getElementById('cal-hand-edit-panel');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;panel.classList.toggle('hidden');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!panel.classList.contains('hidden'))&nbsp;renderHandEditPanel();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;renderHandEditPanel()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;panel&nbsp;=&nbsp;document.getElementById('cal-hand-edit-panel');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;dates&nbsp;=&nbsp;generateBusinessDates(state.turns.length);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!dates.length)&nbsp;return;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;calc&nbsp;=&nbsp;getDayCalculation(state.selectedDate);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!calc.turnInfo.slots.length)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;panel.innerHTML&nbsp;=&nbsp;`&lt;p&nbsp;class="text-[11px]&nbsp;text-slate-400"&gt;Asigna&nbsp;un&nbsp;beneficiario&nbsp;a&nbsp;este&nbsp;turno&nbsp;primero.&lt;/p&gt;`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;metodos&nbsp;=&nbsp;['Yape',&nbsp;'Plin',&nbsp;'Yape&nbsp;/&nbsp;Plin',&nbsp;'BCP',&nbsp;'Interbank',&nbsp;'BBVA',&nbsp;'Scotiabank',&nbsp;'Otro&nbsp;banco&nbsp;/&nbsp;CCI'];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;panel.innerHTML&nbsp;=&nbsp;calc.turnInfo.slots.map(s&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;p&nbsp;=&nbsp;state.players.find(x&nbsp;=&gt;&nbsp;x.id&nbsp;===&nbsp;s.playerId);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!p)&nbsp;return&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;opts&nbsp;=&nbsp;metodos.map(m&nbsp;=&gt;&nbsp;`&lt;option&nbsp;value="${m}"&nbsp;${(p.metodoPago&nbsp;||&nbsp;'Yape')&nbsp;===&nbsp;m&nbsp;?&nbsp;'selected'&nbsp;:&nbsp;''}&gt;${m}&lt;/option&gt;`).join('');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return&nbsp;`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="bg-blue-50/50&nbsp;border&nbsp;border-blue-100&nbsp;rounded-2xl&nbsp;p-3&nbsp;space-y-2"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[11px]&nbsp;font-bold&nbsp;text-blue-800"&gt;${escapeHtml(p.name)}&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-2&nbsp;gap-2"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;select&nbsp;onchange="quickUpdatePlayerPay('${p.id}',&nbsp;'metodoPago',&nbsp;this.value)"&nbsp;class="fintech-input&nbsp;px-2.5&nbsp;py-1.5&nbsp;text-xs"&gt;${opts}&lt;/select&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="text"&nbsp;value="${escapeHtml(p.cuenta&nbsp;||&nbsp;'')}"&nbsp;oninput="quickUpdatePlayerPay('${p.id}',&nbsp;'cuenta',&nbsp;this.value)"&nbsp;placeholder="N°&nbsp;o&nbsp;CCI"&nbsp;class="fintech-input&nbsp;px-2.5&nbsp;py-1.5&nbsp;text-xs"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="text"&nbsp;value="${escapeHtml(p.titular&nbsp;||&nbsp;'')}"&nbsp;oninput="quickUpdatePlayerPay('${p.id}',&nbsp;'titular',&nbsp;this.value)"&nbsp;placeholder="Titular&nbsp;de&nbsp;la&nbsp;cuenta"&nbsp;class="w-full&nbsp;fintech-input&nbsp;px-2.5&nbsp;py-1.5&nbsp;text-xs"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}).join('');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;quickUpdatePlayerPay(playerId,&nbsp;field,&nbsp;value)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;idx&nbsp;=&nbsp;state.players.findIndex(p&nbsp;=&gt;&nbsp;p.id&nbsp;===&nbsp;playerId);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(idx&nbsp;===&nbsp;-1)&nbsp;return;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.players[idx][field]&nbsp;=&nbsp;value;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;saveState();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;built&nbsp;=&nbsp;buildHandMessageForDate(state.selectedDate);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-hand-msg-preview').textContent&nbsp;=&nbsp;built.text;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-hand-wa-link').href&nbsp;=&nbsp;`https://wa.me/?text=${encodeURIComponent(built.text)}`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('inicio-hand-wa-link').href&nbsp;=&nbsp;`https://wa.me/?text=${encodeURIComponent(built.text)}`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderJugadores();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;assignTurnSlot(index,&nbsp;slotKey,&nbsp;slotId)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;ensureTurnsLength();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.turns[index][slotKey]&nbsp;=&nbsp;slotId;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(slotKey&nbsp;===&nbsp;'slot1'&nbsp;&amp;&amp;&nbsp;slotId)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;sObj&nbsp;=&nbsp;getAllSlots().find(s&nbsp;=&gt;&nbsp;s.slotId&nbsp;===&nbsp;slotId);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(sObj&nbsp;&amp;&amp;&nbsp;!sObj.isHalf)&nbsp;state.turns[index].slot2&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;saveState();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderAll();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;Sorteo&nbsp;aleatorio&nbsp;inteligente&nbsp;con&nbsp;Fisher-Yates</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;randomizeTurns()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;ensureTurnsLength();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;allSlots&nbsp;=&nbsp;getAllSlots();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!allSlots.length)&nbsp;return&nbsp;showToast('Registra&nbsp;participantes&nbsp;primero');</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;assigned&nbsp;=&nbsp;new&nbsp;Set();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.turns.forEach(t&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(t.slot1)&nbsp;assigned.add(t.slot1);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(t.slot2)&nbsp;assigned.add(t.slot2);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;});</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;unassignedFull&nbsp;=&nbsp;allSlots.filter(s&nbsp;=&gt;&nbsp;!assigned.has(s.slotId)&nbsp;&amp;&amp;&nbsp;!s.isHalf).map(s&nbsp;=&gt;&nbsp;s.slotId);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;unassignedHalf&nbsp;=&nbsp;allSlots.filter(s&nbsp;=&gt;&nbsp;!assigned.has(s.slotId)&nbsp;&amp;&amp;&nbsp;s.isHalf).map(s&nbsp;=&gt;&nbsp;s.slotId);</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!unassignedFull.length&nbsp;&amp;&amp;&nbsp;!unassignedHalf.length)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return&nbsp;showToast('Todos&nbsp;los&nbsp;cupos&nbsp;ya&nbsp;están&nbsp;asignados');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;shuffle&nbsp;=&nbsp;arr&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;for&nbsp;(let&nbsp;i&nbsp;=&nbsp;arr.length&nbsp;-&nbsp;1;&nbsp;i&nbsp;&gt;&nbsp;0;&nbsp;i--)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;j&nbsp;=&nbsp;Math.floor(Math.random()&nbsp;*&nbsp;(i&nbsp;+&nbsp;1));</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;[arr[i],&nbsp;arr[j]]&nbsp;=&nbsp;[arr[j],&nbsp;arr[i]];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;shuffle(unassignedFull);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;shuffle(unassignedHalf);</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;let&nbsp;completedCount&nbsp;=&nbsp;0;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;state.turns.forEach(t&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(t.slot1&nbsp;&amp;&amp;&nbsp;!t.slot2)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;s1&nbsp;=&nbsp;allSlots.find(s&nbsp;=&gt;&nbsp;s.slotId&nbsp;===&nbsp;t.slot1);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(s1&nbsp;&amp;&amp;&nbsp;s1.isHalf&nbsp;&amp;&amp;&nbsp;unassignedHalf.length)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;t.slot2&nbsp;=&nbsp;unassignedHalf.shift();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;completedCount++;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;});</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;state.turns.forEach(t&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!t.slot1&nbsp;&amp;&amp;&nbsp;!t.slot2)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(unassignedFull.length)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;t.slot1&nbsp;=&nbsp;unassignedFull.shift();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;completedCount++;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}&nbsp;else&nbsp;if&nbsp;(unassignedHalf.length)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;t.slot1&nbsp;=&nbsp;unassignedHalf.shift();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(unassignedHalf.length)&nbsp;t.slot2&nbsp;=&nbsp;unassignedHalf.shift();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;completedCount++;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;});</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;saveState();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderAll();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;showToast(`Listo:&nbsp;${completedCount}&nbsp;turno(s)&nbsp;completado(s)`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;EXPORTAR&nbsp;/&nbsp;IMPORTAR&nbsp;JSON</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;exportJSON()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;dataStr&nbsp;=&nbsp;JSON.stringify(state,&nbsp;null,&nbsp;2);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;blob&nbsp;=&nbsp;new&nbsp;Blob([dataStr],&nbsp;{&nbsp;type:&nbsp;'application/json'&nbsp;});</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;url&nbsp;=&nbsp;URL.createObjectURL(blob);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;a&nbsp;=&nbsp;document.createElement('a');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;a.href&nbsp;=&nbsp;url;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;a.download&nbsp;=&nbsp;`respaldo-redondilla-${formatDateISO(new&nbsp;Date())}.json`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.body.appendChild(a);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;a.click();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.body.removeChild(a);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;URL.revokeObjectURL(url);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;showToast('Respaldo&nbsp;JSON&nbsp;descargado');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;importJSON(event)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;file&nbsp;=&nbsp;event.target.files?.[0];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!file)&nbsp;return;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;reader&nbsp;=&nbsp;new&nbsp;FileReader();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;reader.onload&nbsp;=&nbsp;function(e)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;try&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;parsed&nbsp;=&nbsp;JSON.parse(e.target.result);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(parsed&nbsp;&amp;&amp;&nbsp;parsed.config&nbsp;&amp;&amp;&nbsp;Array.isArray(parsed.players))&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state&nbsp;=&nbsp;parsed;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!state.splits)&nbsp;state.splits&nbsp;=&nbsp;{};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;ensureTurnsLength();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;saveState();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderAll();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;showToast('Respaldo&nbsp;restaurado&nbsp;correctamente');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}&nbsp;else&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;showToast('Archivo&nbsp;JSON&nbsp;inválido');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}&nbsp;catch&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;showToast('Error&nbsp;al&nbsp;leer&nbsp;el&nbsp;JSON');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;reader.readAsText(file);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;event.target.value&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;HISTORIAL&nbsp;DE&nbsp;REDONDILLAS</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;archiveCurrentRedondilla()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!state.players.length)&nbsp;return&nbsp;showToast('No&nbsp;hay&nbsp;participantes&nbsp;para&nbsp;archivar');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;ensureTurnsLength();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;dates&nbsp;=&nbsp;generateBusinessDates(state.turns.length);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;let&nbsp;totalRecaudadoCents&nbsp;=&nbsp;0;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;lateCounts&nbsp;=&nbsp;{};</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;Object.keys(state.payments&nbsp;||&nbsp;{}).forEach(dateIso&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;dayObj&nbsp;=&nbsp;state.payments[dateIso]&nbsp;||&nbsp;{};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.players.forEach(p&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;rec&nbsp;=&nbsp;dayObj[p.id];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!rec)&nbsp;return;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;totalRecaudadoCents&nbsp;+=&nbsp;getPaidCentsForRecord(rec,&nbsp;getPlayerAmountCents(p));</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(rec.status&nbsp;===&nbsp;'tarde')&nbsp;lateCounts[p.name]&nbsp;=&nbsp;(lateCounts[p.name]&nbsp;||&nbsp;0)&nbsp;+&nbsp;1;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;});</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;});</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;entry&nbsp;=&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;id:&nbsp;uid(),</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;nombre:&nbsp;state.config.nombre&nbsp;||&nbsp;'Redondilla',</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;fechaInicio:&nbsp;dates[0]&nbsp;||&nbsp;state.config.fechaInicio,</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;fechaFin:&nbsp;dates[dates.length&nbsp;-&nbsp;1]&nbsp;||&nbsp;state.config.fechaInicio,</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;pozoDiario:&nbsp;getTotalPot(),</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;totalRecaudado:&nbsp;fromCents(totalRecaudadoCents),</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;players:&nbsp;state.players.map(p&nbsp;=&gt;&nbsp;({&nbsp;name:&nbsp;p.name,&nbsp;monto:&nbsp;getPlayerAmount(p)&nbsp;})),</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;lateSummary:&nbsp;Object.entries(lateCounts).map(([name,&nbsp;count])&nbsp;=&gt;&nbsp;({&nbsp;name,&nbsp;count&nbsp;}))</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;};</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!Array.isArray(state.history))&nbsp;state.history&nbsp;=&nbsp;[];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.history.unshift(entry);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;saveState();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderHistory();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;showToast('Redondilla&nbsp;guardada&nbsp;en&nbsp;historial');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;deleteHistoryEntry(id)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.history&nbsp;=&nbsp;(state.history&nbsp;||&nbsp;[]).filter(h&nbsp;=&gt;&nbsp;h.id&nbsp;!==&nbsp;id);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;saveState();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderHistory();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;showToast('Registro&nbsp;eliminado');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;renderHistory()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;list&nbsp;=&nbsp;document.getElementById('history-list');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;countEl&nbsp;=&nbsp;document.getElementById('history-count');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;items&nbsp;=&nbsp;state.history&nbsp;||&nbsp;[];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;countEl.textContent&nbsp;=&nbsp;items.length;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!items.length)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;list.innerHTML&nbsp;=&nbsp;`&lt;p&nbsp;class="text-[11px]&nbsp;text-slate-400&nbsp;text-center&nbsp;py-2"&gt;Aún&nbsp;no&nbsp;hay&nbsp;redondillas&nbsp;archivadas.&lt;/p&gt;`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;list.innerHTML&nbsp;=&nbsp;items.map(h&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;lateHtml&nbsp;=&nbsp;h.lateSummary?.length</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;?&nbsp;h.lateSummary.map(l&nbsp;=&gt;&nbsp;`&lt;span&nbsp;class="inline-block&nbsp;bg-amber-50&nbsp;text-amber-700&nbsp;text-[10px]&nbsp;font-bold&nbsp;px-2&nbsp;py-0.5&nbsp;rounded-full"&gt;${escapeHtml(l.name)}&nbsp;(${l.count}x)&lt;/span&gt;`).join('&nbsp;')</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;:&nbsp;`&lt;span&nbsp;class="text-[11px]&nbsp;text-emerald-600&nbsp;font-semibold"&gt;Sin&nbsp;pagos&nbsp;tarde&lt;/span&gt;`;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;playersHtml&nbsp;=&nbsp;(h.players&nbsp;||&nbsp;[]).map(p&nbsp;=&gt;&nbsp;`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;justify-between&nbsp;text-[11px]&nbsp;py-1&nbsp;border-b&nbsp;border-slate-100&nbsp;last:border-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="text-slate-700&nbsp;font-medium"&gt;${escapeHtml(p.name)}&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="text-slate-900&nbsp;font-bold"&gt;${formatMoney(p.monto)}&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`).join('');</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;return&nbsp;`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;details&nbsp;class="group&nbsp;bg-slate-50&nbsp;border&nbsp;border-slate-900/[0.06]&nbsp;rounded-2xl&nbsp;overflow-hidden"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;summary&nbsp;class="p-3.5&nbsp;flex&nbsp;items-center&nbsp;justify-between&nbsp;gap-2&nbsp;cursor-pointer&nbsp;list-none"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="min-w-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-xs&nbsp;font-bold&nbsp;text-slate-900&nbsp;truncate"&gt;${escapeHtml(h.nombre)}&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[10px]&nbsp;text-slate-500&nbsp;mt-0.5"&gt;${formatShortDDMM(h.fechaInicio)}&nbsp;–&nbsp;${formatShortDDMM(h.fechaFin)}&nbsp;·&nbsp;${h.players.length}&nbsp;jug.&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="text-right&nbsp;shrink-0&nbsp;flex&nbsp;items-center&nbsp;gap-2"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-xs&nbsp;font-extrabold&nbsp;text-blue-700"&gt;${formatMoney(h.totalRecaudado)}&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[9px]&nbsp;text-slate-400"&gt;recaudado&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;svg&nbsp;class="w-4&nbsp;h-4&nbsp;text-slate-400&nbsp;transition-transform&nbsp;group-open:rotate-180"&nbsp;fill="none"&nbsp;stroke="currentColor"&nbsp;stroke-width="2"&nbsp;viewBox="0&nbsp;0&nbsp;24&nbsp;24"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;path&nbsp;stroke-linecap="round"&nbsp;stroke-linejoin="round"&nbsp;d="M19&nbsp;9l-7&nbsp;7-7-7"/&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/svg&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/summary&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="px-3.5&nbsp;pb-3.5&nbsp;pt-2.5&nbsp;border-t&nbsp;border-slate-200/60&nbsp;space-y-2.5&nbsp;bg-white"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[10px]&nbsp;font-bold&nbsp;uppercase&nbsp;tracking-wider&nbsp;text-slate-400&nbsp;mb-1"&gt;Participantes&nbsp;y&nbsp;montos&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;${playersHtml}&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[10px]&nbsp;font-bold&nbsp;uppercase&nbsp;tracking-wider&nbsp;text-slate-400&nbsp;mb-1"&gt;Pagos&nbsp;tarde&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;flex-wrap&nbsp;gap-1"&gt;${lateHtml}&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;justify-end&nbsp;pt-1"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="deleteHistoryEntry('${h.id}')"&nbsp;class="text-[11px]&nbsp;font-semibold&nbsp;text-rose-500"&gt;Eliminar&nbsp;del&nbsp;historial&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/details&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}).join('');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;PESTAÑA&nbsp;2:&nbsp;JUGADORES&nbsp;Y&nbsp;SORTEO</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;savePlayer()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;editId&nbsp;=&nbsp;document.getElementById('player-edit-id').value;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;name&nbsp;=&nbsp;document.getElementById('player-name').value.trim();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;phone&nbsp;=&nbsp;document.getElementById('player-phone').value.trim().replace(/\s+/g,&nbsp;'');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;monto&nbsp;=&nbsp;Number(document.getElementById('player-monto').value);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;metodoPago&nbsp;=&nbsp;document.getElementById('player-metodo').value&nbsp;||&nbsp;'Yape';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;cuenta&nbsp;=&nbsp;document.getElementById('player-cuenta').value.trim();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;titular&nbsp;=&nbsp;document.getElementById('player-titular').value.trim();</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!name)&nbsp;return&nbsp;showToast('Ingresa&nbsp;el&nbsp;nombre');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!monto&nbsp;||&nbsp;monto&nbsp;&lt;=&nbsp;0)&nbsp;return&nbsp;showToast('Ingresa&nbsp;un&nbsp;monto&nbsp;válido');</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(editId)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;idx&nbsp;=&nbsp;state.players.findIndex(p&nbsp;=&gt;&nbsp;p.id&nbsp;===&nbsp;editId);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(idx&nbsp;!==&nbsp;-1)&nbsp;state.players[idx]&nbsp;=&nbsp;{&nbsp;...state.players[idx],&nbsp;name,&nbsp;phone,&nbsp;monto,&nbsp;metodoPago,&nbsp;cuenta,&nbsp;titular&nbsp;};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;cancelEditPlayer();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;showToast('Participante&nbsp;actualizado');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}&nbsp;else&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.players.push({&nbsp;id:&nbsp;uid(),&nbsp;name,&nbsp;phone,&nbsp;monto,&nbsp;metodoPago,&nbsp;cuenta,&nbsp;titular&nbsp;});</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;showToast('Participante&nbsp;agregado');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-name').value&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-phone').value&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-monto').value&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-metodo').value&nbsp;=&nbsp;'Yape';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-cuenta').value&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-titular').value&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;ensureTurnsLength();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;saveState();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderAll();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;editPlayer(id)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;p&nbsp;=&nbsp;state.players.find(x&nbsp;=&gt;&nbsp;x.id&nbsp;===&nbsp;id);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!p)&nbsp;return;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-edit-id').value&nbsp;=&nbsp;p.id;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-name').value&nbsp;=&nbsp;p.name;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-phone').value&nbsp;=&nbsp;p.phone&nbsp;||&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-monto').value&nbsp;=&nbsp;getPlayerAmount(p);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-metodo').value&nbsp;=&nbsp;p.metodoPago&nbsp;||&nbsp;'Yape';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-cuenta').value&nbsp;=&nbsp;p.cuenta&nbsp;||&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-titular').value&nbsp;=&nbsp;p.titular&nbsp;||&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('form-player-title').textContent&nbsp;=&nbsp;'Editar&nbsp;Participante';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('btn-save-player').textContent&nbsp;=&nbsp;'Guardar&nbsp;cambios';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('btn-cancel-edit').classList.remove('hidden');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;window.scrollTo({&nbsp;top:&nbsp;0,&nbsp;behavior:&nbsp;'smooth'&nbsp;});</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;cancelEditPlayer()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-edit-id').value&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-name').value&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-phone').value&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-monto').value&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-metodo').value&nbsp;=&nbsp;'Yape';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-cuenta').value&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('player-titular').value&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('form-player-title').textContent&nbsp;=&nbsp;'Nuevo&nbsp;Participante';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('btn-save-player').textContent&nbsp;=&nbsp;'+&nbsp;Agregar&nbsp;Participante';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('btn-cancel-edit').classList.add('hidden');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;deletePlayer(id)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.players&nbsp;=&nbsp;state.players.filter(p&nbsp;=&gt;&nbsp;p.id&nbsp;!==&nbsp;id);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;ensureTurnsLength();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;saveState();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderAll();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;showToast('Participante&nbsp;eliminado');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;renderJugadores()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;ensureTurnsLength();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('players-count').textContent&nbsp;=&nbsp;state.players.length;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('players-total-pot').textContent&nbsp;=&nbsp;`Pozo:&nbsp;${formatMoneyFromCents(getTotalPotCents())}`;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;list&nbsp;=&nbsp;document.getElementById('players-list');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!state.players.length)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;list.innerHTML&nbsp;=&nbsp;`&lt;p&nbsp;class="text-xs&nbsp;text-slate-400&nbsp;text-center&nbsp;py-5"&gt;Aún&nbsp;no&nbsp;hay&nbsp;participantes.&nbsp;Agrega&nbsp;uno&nbsp;arriba&nbsp;o&nbsp;carga&nbsp;el&nbsp;ejemplo&nbsp;en&nbsp;Inicio.&lt;/p&gt;`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}&nbsp;else&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;list.innerHTML&nbsp;=&nbsp;state.players.map(p&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;waUrl&nbsp;=&nbsp;buildWhatsAppUrl(p.phone,&nbsp;`Hola&nbsp;${p.name},&nbsp;te&nbsp;escribo&nbsp;respecto&nbsp;a&nbsp;${state.config.nombre}.`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return&nbsp;`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="bg-slate-50&nbsp;border&nbsp;border-slate-900/[0.05]&nbsp;rounded-2xl&nbsp;p-3&nbsp;flex&nbsp;items-center&nbsp;justify-between&nbsp;gap-2"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="min-w-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-center&nbsp;gap-2&nbsp;flex-wrap"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-sm&nbsp;font-bold&nbsp;text-slate-900&nbsp;truncate"&gt;${escapeHtml(p.name)}&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="text-[10px]&nbsp;font-bold&nbsp;px-2&nbsp;py-0.5&nbsp;rounded-full&nbsp;bg-blue-50&nbsp;text-blue-700&nbsp;shrink-0"&gt;${formatMoneyFromCents(getPlayerAmountCents(p))}&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[11px]&nbsp;font-semibold&nbsp;text-blue-600&nbsp;mt-0.5"&gt;${getManosSummaryText(p)}&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[11px]&nbsp;text-slate-500&nbsp;truncate"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;${p.cuenta&nbsp;?&nbsp;`${escapeHtml(p.metodoPago&nbsp;||&nbsp;'Yape')}:&nbsp;${escapeHtml(p.cuenta)}`&nbsp;:&nbsp;(p.phone&nbsp;?&nbsp;escapeHtml(p.phone)&nbsp;:&nbsp;'Sin&nbsp;cuenta')}${p.titular&nbsp;?&nbsp;`&nbsp;·&nbsp;${escapeHtml(p.titular)}`&nbsp;:&nbsp;''}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-center&nbsp;gap-1.5&nbsp;shrink-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;a&nbsp;href="${waUrl}"&nbsp;target="_blank"&nbsp;rel="noopener"&nbsp;class="w-8&nbsp;h-8&nbsp;rounded-xl&nbsp;bg-emerald-50&nbsp;text-emerald-600&nbsp;flex&nbsp;items-center&nbsp;justify-center"&nbsp;title="WhatsApp"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;svg&nbsp;class="w-4&nbsp;h-4"&nbsp;fill="currentColor"&nbsp;viewBox="0&nbsp;0&nbsp;24&nbsp;24"&gt;&lt;path&nbsp;d="M12.04&nbsp;2C6.58&nbsp;2&nbsp;2.13&nbsp;6.45&nbsp;2.13&nbsp;11.91c0&nbsp;1.75.46&nbsp;3.45&nbsp;1.32&nbsp;4.95L2&nbsp;22l5.25-1.38c1.45.79&nbsp;3.08&nbsp;1.21&nbsp;4.79&nbsp;1.21&nbsp;5.46&nbsp;0&nbsp;9.91-4.45&nbsp;9.91-9.91S17.5&nbsp;2&nbsp;12.04&nbsp;2zm5.82&nbsp;14.01c-.24.68-1.42&nbsp;1.3-1.95&nbsp;1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.25-4.81-4.18-4.96-4.38-.15-.2-1.19-1.58-1.19-3.01&nbsp;0-1.43.75-2.13&nbsp;1.02-2.42.27-.29.59-.36.79-.36h.57c.18&nbsp;0&nbsp;.43-.07.67.51.24.59.82&nbsp;2.02.9&nbsp;2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75&nbsp;1.24&nbsp;1.61&nbsp;2.01&nbsp;1.11.99&nbsp;2.04&nbsp;1.3&nbsp;2.33&nbsp;1.44.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1&nbsp;1.71.81&nbsp;2&nbsp;.95.29.15.49.22.56.34.07.12.07.7-.17&nbsp;1.38z"/&gt;&lt;/svg&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/a&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="editPlayer('${p.id}')"&nbsp;class="w-8&nbsp;h-8&nbsp;rounded-xl&nbsp;bg-white&nbsp;border&nbsp;border-slate-200&nbsp;text-slate-600&nbsp;flex&nbsp;items-center&nbsp;justify-center"&nbsp;title="Editar"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;svg&nbsp;class="w-3.5&nbsp;h-3.5"&nbsp;fill="none"&nbsp;stroke="currentColor"&nbsp;stroke-width="2"&nbsp;viewBox="0&nbsp;0&nbsp;24&nbsp;24"&gt;&lt;path&nbsp;stroke-linecap="round"&nbsp;stroke-linejoin="round"&nbsp;d="M15.232&nbsp;5.232l3.536&nbsp;3.536M9&nbsp;11l6.232-6.232a2.5&nbsp;2.5&nbsp;0&nbsp;113.536&nbsp;3.536L12.536&nbsp;14.536a2&nbsp;2&nbsp;0&nbsp;01-.878.513L9&nbsp;16l.951-2.658A2&nbsp;2&nbsp;0&nbsp;0110.464&nbsp;12.464L9&nbsp;11z"/&gt;&lt;/svg&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="deletePlayer('${p.id}')"&nbsp;class="w-8&nbsp;h-8&nbsp;rounded-xl&nbsp;bg-rose-50&nbsp;text-rose-500&nbsp;flex&nbsp;items-center&nbsp;justify-center"&nbsp;title="Eliminar"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;svg&nbsp;class="w-3.5&nbsp;h-3.5"&nbsp;fill="none"&nbsp;stroke="currentColor"&nbsp;stroke-width="2"&nbsp;viewBox="0&nbsp;0&nbsp;24&nbsp;24"&gt;&lt;path&nbsp;stroke-linecap="round"&nbsp;stroke-linejoin="round"&nbsp;d="M19&nbsp;7l-.867&nbsp;12.142A2&nbsp;2&nbsp;0&nbsp;0116.138&nbsp;21H7.862a2&nbsp;2&nbsp;0&nbsp;01-1.995-1.858L5&nbsp;7m5&nbsp;4v6m4-6v6m1-10V4a1&nbsp;1&nbsp;0&nbsp;00-1-1h-4a1&nbsp;1&nbsp;0&nbsp;00-1&nbsp;1v3M4&nbsp;7h16"/&gt;&lt;/svg&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}).join('');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;turnsEl&nbsp;=&nbsp;document.getElementById('turns-list');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!state.turns.length)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;turnsEl.innerHTML&nbsp;=&nbsp;`&lt;p&nbsp;class="text-xs&nbsp;text-slate-400&nbsp;text-center&nbsp;py-4"&gt;Agrega&nbsp;participantes&nbsp;para&nbsp;generar&nbsp;los&nbsp;turnos.&lt;/p&gt;`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;dates&nbsp;=&nbsp;generateBusinessDates(state.turns.length);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;allSlots&nbsp;=&nbsp;getAllSlots();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;assignedIds&nbsp;=&nbsp;new&nbsp;Set();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.turns.forEach(t&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(t.slot1)&nbsp;assignedIds.add(t.slot1);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(t.slot2)&nbsp;assignedIds.add(t.slot2);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;});</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;turnsEl.innerHTML&nbsp;=&nbsp;state.turns.map((t,&nbsp;idx)&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;cur1&nbsp;=&nbsp;t.slot1&nbsp;||&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;cur2&nbsp;=&nbsp;t.slot2&nbsp;||&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;s1Obj&nbsp;=&nbsp;allSlots.find(s&nbsp;=&gt;&nbsp;s.slotId&nbsp;===&nbsp;cur1);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;showSecondSlot&nbsp;=&nbsp;Boolean(s1Obj&nbsp;&amp;&amp;&nbsp;s1Obj.isHalf);</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;opts1&nbsp;=&nbsp;allSlots</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.filter(s&nbsp;=&gt;&nbsp;s.slotId&nbsp;===&nbsp;cur1&nbsp;||&nbsp;!assignedIds.has(s.slotId))</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.map(s&nbsp;=&gt;&nbsp;`&lt;option&nbsp;value="${s.slotId}"&nbsp;${s.slotId&nbsp;===&nbsp;cur1&nbsp;?&nbsp;'selected'&nbsp;:&nbsp;''}&gt;${escapeHtml(s.label)}&lt;/option&gt;`)</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.join('');</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;opts2&nbsp;=&nbsp;showSecondSlot</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;?&nbsp;allSlots</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.filter(s&nbsp;=&gt;&nbsp;s.isHalf&nbsp;&amp;&amp;&nbsp;(s.slotId&nbsp;===&nbsp;cur2&nbsp;||&nbsp;!assignedIds.has(s.slotId)))</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.map(s&nbsp;=&gt;&nbsp;`&lt;option&nbsp;value="${s.slotId}"&nbsp;${s.slotId&nbsp;===&nbsp;cur2&nbsp;?&nbsp;'selected'&nbsp;:&nbsp;''}&gt;${escapeHtml(s.label)}&lt;/option&gt;`)</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.join('')</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;:&nbsp;'';</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;return&nbsp;`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="bg-slate-50&nbsp;border&nbsp;border-slate-900/[0.05]&nbsp;rounded-2xl&nbsp;p-2.5&nbsp;space-y-2"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-center&nbsp;gap-2.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="w-12&nbsp;text-center&nbsp;shrink-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="block&nbsp;text-[11px]&nbsp;font-extrabold&nbsp;text-blue-700"&gt;#${idx&nbsp;+&nbsp;1}&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="block&nbsp;text-[10px]&nbsp;font-semibold&nbsp;text-slate-500"&gt;${formatShortDDMM(dates[idx])}&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;select&nbsp;onchange="assignTurnSlot(${idx},&nbsp;'slot1',&nbsp;this.value)"&nbsp;class="flex-1&nbsp;fintech-input&nbsp;px-3&nbsp;py-2&nbsp;text-xs&nbsp;font-semibold"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;option&nbsp;value=""&gt;—&nbsp;Sin&nbsp;asignar&nbsp;—&lt;/option&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;${opts1}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/select&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;${showSecondSlot&nbsp;?&nbsp;`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-center&nbsp;gap-2.5&nbsp;pl-14"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;select&nbsp;onchange="assignTurnSlot(${idx},&nbsp;'slot2',&nbsp;this.value)"&nbsp;class="flex-1&nbsp;fintech-input&nbsp;px-3&nbsp;py-2&nbsp;text-xs&nbsp;font-semibold&nbsp;border-dashed&nbsp;border-blue-300&nbsp;bg-blue-50/40"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;option&nbsp;value=""&gt;—&nbsp;2°&nbsp;medio&nbsp;turno&nbsp;(opcional)&nbsp;—&lt;/option&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;${opts2}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/select&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`&nbsp;:&nbsp;''}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}).join('');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;PESTAÑA&nbsp;3:&nbsp;CALENDARIO&nbsp;Y&nbsp;CONTROL&nbsp;DIARIO</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;selectCalendarDate(iso)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.selectedDate&nbsp;=&nbsp;iso;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;saveState();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderCalendario();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderInicio();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;setPaymentStatus(dateIso,&nbsp;playerId,&nbsp;status,&nbsp;expectedDue)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!state.payments[dateIso])&nbsp;state.payments[dateIso]&nbsp;=&nbsp;{};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;existing&nbsp;=&nbsp;state.payments[dateIso][playerId]&nbsp;||&nbsp;{};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;let&nbsp;amountPaid&nbsp;=&nbsp;existing.amountPaid;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(status&nbsp;===&nbsp;'pago'&nbsp;||&nbsp;status&nbsp;===&nbsp;'tarde')&nbsp;amountPaid&nbsp;=&nbsp;expectedDue;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;else&nbsp;if&nbsp;(status&nbsp;===&nbsp;'parcial'&nbsp;&amp;&amp;&nbsp;(amountPaid&nbsp;===&nbsp;undefined&nbsp;||&nbsp;amountPaid&nbsp;===&nbsp;''&nbsp;||&nbsp;Number(amountPaid)&nbsp;&gt;=&nbsp;expectedDue))&nbsp;amountPaid&nbsp;=&nbsp;Math.round((expectedDue&nbsp;/&nbsp;2)&nbsp;*&nbsp;100)&nbsp;/&nbsp;100;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;else&nbsp;if&nbsp;(status&nbsp;===&nbsp;'falta')&nbsp;amountPaid&nbsp;=&nbsp;0;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;state.payments[dateIso][playerId]&nbsp;=&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;status,</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;amountPaid,</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;note:&nbsp;existing.note&nbsp;||&nbsp;''</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;saveState();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderCalendario();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderInicio();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;updatePaymentField(dateIso,&nbsp;playerId,&nbsp;field,&nbsp;value)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!state.payments[dateIso])&nbsp;state.payments[dateIso]&nbsp;=&nbsp;{};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;existing&nbsp;=&nbsp;state.payments[dateIso][playerId]&nbsp;||&nbsp;{&nbsp;status:&nbsp;'falta',&nbsp;amountPaid:&nbsp;0,&nbsp;note:&nbsp;''&nbsp;};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;existing[field]&nbsp;=&nbsp;value;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.payments[dateIso][playerId]&nbsp;=&nbsp;existing;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;saveState();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(field&nbsp;===&nbsp;'amountPaid')&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;calc&nbsp;=&nbsp;getDayCalculation(dateIso);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-collected-label').textContent&nbsp;=&nbsp;`Recaudado:&nbsp;${formatMoneyFromCents(calc.recaudadoCents)}`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-missing-label').textContent&nbsp;=&nbsp;`Falta:&nbsp;${formatMoneyFromCents(calc.faltaCents)}`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderInicio();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;renderCalendario()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;ensureTurnsLength();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;dates&nbsp;=&nbsp;generateBusinessDates(state.turns.length);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;strip&nbsp;=&nbsp;document.getElementById('calendar-dates');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;list&nbsp;=&nbsp;document.getElementById('cal-participants-list');</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!dates.length)&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;strip.innerHTML&nbsp;=&nbsp;`&lt;span&nbsp;class="text-xs&nbsp;text-slate-400"&gt;Agrega&nbsp;jugadores&nbsp;para&nbsp;ver&nbsp;el&nbsp;calendario.&lt;/span&gt;`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-day-label').textContent&nbsp;=&nbsp;'Sin&nbsp;fechas';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-recipient-name').textContent&nbsp;=&nbsp;'—';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-net-note').textContent&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-pot-total').textContent&nbsp;=&nbsp;'S/&nbsp;0';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-balance-alert').classList.add('hidden');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;list.innerHTML&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!state.selectedDate&nbsp;||&nbsp;!dates.includes(state.selectedDate))&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.selectedDate&nbsp;=&nbsp;dates[0];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;strip.innerHTML&nbsp;=&nbsp;dates.map((iso,&nbsp;idx)&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;active&nbsp;=&nbsp;iso&nbsp;===&nbsp;state.selectedDate;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;d&nbsp;=&nbsp;parseDateLocal(iso);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;dias&nbsp;=&nbsp;['Dom',&nbsp;'Lun',&nbsp;'Mar',&nbsp;'Mié',&nbsp;'Jue',&nbsp;'Vie',&nbsp;'Sáb'];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return&nbsp;`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="selectCalendarDate('${iso}')"&nbsp;class="shrink-0&nbsp;w-16&nbsp;py-2.5&nbsp;rounded-2xl&nbsp;border&nbsp;text-center&nbsp;transition-all&nbsp;${active&nbsp;?&nbsp;'bg-blue-600&nbsp;text-white&nbsp;border-blue-600&nbsp;shadow-md&nbsp;shadow-blue-600/25'&nbsp;:&nbsp;'bg-slate-50&nbsp;text-slate-700&nbsp;border-slate-200/70'}"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="block&nbsp;text-[10px]&nbsp;font-semibold&nbsp;${active&nbsp;?&nbsp;'text-blue-100'&nbsp;:&nbsp;'text-slate-400'}"&gt;${dias[d.getDay()]}&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="block&nbsp;text-sm&nbsp;font-extrabold&nbsp;leading-tight&nbsp;mt-0.5"&gt;${d.getDate()}&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;span&nbsp;class="block&nbsp;text-[9px]&nbsp;font-bold&nbsp;${active&nbsp;?&nbsp;'text-blue-100'&nbsp;:&nbsp;'text-slate-400'}"&gt;#${idx&nbsp;+&nbsp;1}&lt;/span&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}).join('');</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;calc&nbsp;=&nbsp;getDayCalculation(state.selectedDate);</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-day-label').textContent&nbsp;=&nbsp;`${formatDateLong(state.selectedDate)}&nbsp;·&nbsp;Turno&nbsp;#${calc.idx&nbsp;+&nbsp;1}`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-recipient-name').textContent&nbsp;=&nbsp;calc.turnInfo.slots.length&nbsp;?&nbsp;`${calc.turnInfo.title}`&nbsp;:&nbsp;'Sin&nbsp;asignar';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-net-note').textContent&nbsp;=&nbsp;calc.isShared</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;?&nbsp;`Pozo&nbsp;base&nbsp;${formatMoneyFromCents(calc.totalPotCents)}&nbsp;−&nbsp;${formatMoneyFromCents(calc.totalExcludedCents)}&nbsp;=&nbsp;${formatMoneyFromCents(calc.shares[0].netTargetCents)}&nbsp;y&nbsp;${formatMoneyFromCents(calc.shares[1].netTargetCents)}&nbsp;c/u`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;:&nbsp;`Pozo&nbsp;base&nbsp;${formatMoneyFromCents(calc.totalPotCents)}&nbsp;−&nbsp;${formatMoneyFromCents(calc.totalExcludedCents)}&nbsp;(cuota&nbsp;del&nbsp;beneficiario)`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-pot-total').textContent&nbsp;=&nbsp;formatMoneyFromCents(calc.netTotalCents);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-collected-label').textContent&nbsp;=&nbsp;`Recaudado:&nbsp;${formatMoneyFromCents(calc.recaudadoCents)}`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-missing-label').textContent&nbsp;=&nbsp;`Falta:&nbsp;${formatMoneyFromCents(calc.faltaCents)}`;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;renderBalanceAlert('cal-balance-alert',&nbsp;calc);</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;repText&nbsp;=&nbsp;buildDailyReportText(state.selectedDate);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-summary-wa-link').href&nbsp;=&nbsp;`https://wa.me/?text=${encodeURIComponent(repText)}`;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;handBuilt&nbsp;=&nbsp;buildHandMessageForDate(state.selectedDate);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-hand-msg-preview').textContent&nbsp;=&nbsp;handBuilt.text;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;document.getElementById('cal-hand-wa-link').href&nbsp;=&nbsp;`https://wa.me/?text=${encodeURIComponent(handBuilt.text)}`;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;dayPayments&nbsp;=&nbsp;state.payments[state.selectedDate]&nbsp;||&nbsp;{};</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;list.innerHTML&nbsp;=&nbsp;calc.payers.map(item&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;p&nbsp;=&nbsp;item.player;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;expectedCents&nbsp;=&nbsp;item.dueTodayCents;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;expected&nbsp;=&nbsp;item.dueToday;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;rec&nbsp;=&nbsp;dayPayments[p.id]&nbsp;||&nbsp;{&nbsp;status:&nbsp;'falta',&nbsp;amountPaid:&nbsp;0,&nbsp;note:&nbsp;''&nbsp;};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;st&nbsp;=&nbsp;rec.status&nbsp;||&nbsp;'falta';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;paidVal&nbsp;=&nbsp;rec.amountPaid&nbsp;!==&nbsp;undefined&nbsp;?&nbsp;rec.amountPaid&nbsp;:&nbsp;0;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;handsLabel&nbsp;=&nbsp;getHandsCountLabel(expected);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;notaTxt&nbsp;=&nbsp;rec.note&nbsp;?&nbsp;`&nbsp;(Nota:&nbsp;${rec.note})`&nbsp;:&nbsp;'';</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;allocs&nbsp;=&nbsp;calc.allocations[p.id]&nbsp;||&nbsp;[];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;isSplitPayer&nbsp;=&nbsp;calc.isShared&nbsp;&amp;&amp;&nbsp;allocs.length&nbsp;&gt;&nbsp;1;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;savedManual&nbsp;=&nbsp;(state.splits&nbsp;&amp;&amp;&nbsp;state.splits[state.selectedDate]&nbsp;&amp;&amp;&nbsp;state.splits[state.selectedDate][p.id])&nbsp;||&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;targetId&nbsp;=&nbsp;calc.assignment[p.id];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;targetBeneficiary&nbsp;=&nbsp;state.players.find(x&nbsp;=&gt;&nbsp;x.id&nbsp;===&nbsp;targetId);</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;splitSummaryBadge&nbsp;=&nbsp;isSplitPayer&nbsp;?&nbsp;`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[11px]&nbsp;font-bold&nbsp;text-indigo-700&nbsp;bg-indigo-50&nbsp;border&nbsp;border-indigo-100&nbsp;rounded-xl&nbsp;px-2.5&nbsp;py-1&nbsp;inline-block"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;${allocs.map(a&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;ben&nbsp;=&nbsp;state.players.find(x&nbsp;=&gt;&nbsp;x.id&nbsp;===&nbsp;a.targetId);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return&nbsp;`${formatMoneyFromCents(a.amountCents)}&nbsp;a&nbsp;${escapeHtml(ben?.name&nbsp;||&nbsp;'—')}`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}).join('&nbsp;·&nbsp;')}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`&nbsp;:&nbsp;'';</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;splitSelector&nbsp;=&nbsp;calc.isShared&nbsp;?&nbsp;`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;select&nbsp;onchange="setPayerSplit('${state.selectedDate}',&nbsp;'${p.id}',&nbsp;this.value)"&nbsp;class="fintech-input&nbsp;px-2.5&nbsp;py-1&nbsp;text-[11px]&nbsp;font-bold&nbsp;text-blue-700&nbsp;bg-blue-50/70&nbsp;border-blue-200"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;option&nbsp;value=""&nbsp;${!savedManual&nbsp;?&nbsp;'selected'&nbsp;:&nbsp;''}&gt;Balance&nbsp;automático&lt;/option&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;${calc.shares.map(sh&nbsp;=&gt;&nbsp;`&lt;option&nbsp;value="${sh.player?.id}"&nbsp;${savedManual&nbsp;===&nbsp;sh.player?.id&nbsp;?&nbsp;'selected'&nbsp;:&nbsp;''}&gt;Todo&nbsp;a&nbsp;${escapeHtml(sh.player?.name&nbsp;||&nbsp;'—')}&lt;/option&gt;`).join('')}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/select&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`&nbsp;:&nbsp;'';</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;targetText&nbsp;=&nbsp;isSplitPayer</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;?&nbsp;allocs.map(a&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;ben&nbsp;=&nbsp;state.players.find(x&nbsp;=&gt;&nbsp;x.id&nbsp;===&nbsp;a.targetId);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return&nbsp;`*${formatMoneyFromCents(a.amountCents)}*&nbsp;a&nbsp;*${ben?.name&nbsp;||&nbsp;'—'}*`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}).join('&nbsp;y&nbsp;')</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;:&nbsp;(targetBeneficiary&nbsp;?&nbsp;`depositar&nbsp;a&nbsp;*${targetBeneficiary.name}*`&nbsp;:&nbsp;'');</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;let&nbsp;waMsg&nbsp;=&nbsp;'';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(st&nbsp;===&nbsp;'pago')&nbsp;waMsg&nbsp;=&nbsp;`¡Hola&nbsp;${p.name}!&nbsp;Confirmado&nbsp;tu&nbsp;pago&nbsp;de&nbsp;hoy&nbsp;(${formatDateNice(state.selectedDate)})&nbsp;por&nbsp;*${formatMoneyFromCents(toCents(paidVal&nbsp;||&nbsp;expected))}*&nbsp;(${handsLabel})${targetText&nbsp;?&nbsp;`&nbsp;(${targetText})`&nbsp;:&nbsp;''}&nbsp;en&nbsp;${state.config.nombre}.${notaTxt}&nbsp;¡Gracias&nbsp;por&nbsp;tu&nbsp;puntualidad!`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;else&nbsp;if&nbsp;(st&nbsp;===&nbsp;'tarde')&nbsp;waMsg&nbsp;=&nbsp;`Hola&nbsp;${p.name},&nbsp;registramos&nbsp;tu&nbsp;pago&nbsp;de&nbsp;*${formatMoneyFromCents(toCents(paidVal&nbsp;||&nbsp;expected))}*&nbsp;(${handsLabel},&nbsp;marcado&nbsp;como&nbsp;Tarde)&nbsp;del&nbsp;${formatDateNice(state.selectedDate)}&nbsp;en&nbsp;${state.config.nombre}.${notaTxt}&nbsp;¡Gracias!`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;else&nbsp;if&nbsp;(st&nbsp;===&nbsp;'parcial')&nbsp;waMsg&nbsp;=&nbsp;`Hola&nbsp;${p.name},&nbsp;registramos&nbsp;un&nbsp;abono&nbsp;parcial&nbsp;de&nbsp;*${formatMoney(paidVal)}*&nbsp;en&nbsp;${state.config.nombre}&nbsp;(${formatDateNice(state.selectedDate)}).&nbsp;Tu&nbsp;cuota&nbsp;hoy&nbsp;es&nbsp;*${formatMoneyFromCents(expectedCents)}*&nbsp;(${handsLabel}),&nbsp;queda&nbsp;pendiente&nbsp;*${formatMoneyFromCents(Math.max(0,&nbsp;expectedCents&nbsp;-&nbsp;toCents(paidVal)))}*.${notaTxt}`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;else&nbsp;waMsg&nbsp;=&nbsp;`Hola&nbsp;${p.name},&nbsp;te&nbsp;recuerdo&nbsp;tu&nbsp;cuota&nbsp;de&nbsp;hoy&nbsp;(${formatDateNice(state.selectedDate)})&nbsp;de&nbsp;la&nbsp;redondilla&nbsp;*${state.config.nombre}*&nbsp;por&nbsp;*${formatMoneyFromCents(expectedCents)}*&nbsp;(${handsLabel})${targetText&nbsp;?&nbsp;`,&nbsp;${targetText}`&nbsp;:&nbsp;''}.&nbsp;Cuando&nbsp;realices&nbsp;tu&nbsp;pago&nbsp;me&nbsp;pasas&nbsp;el&nbsp;comprobante&nbsp;por&nbsp;favor.&nbsp;¡Gracias!`;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;waUrl&nbsp;=&nbsp;buildWhatsAppUrl(p.phone,&nbsp;waMsg);</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;return&nbsp;`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="fintech-card&nbsp;p-4&nbsp;space-y-3"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="flex&nbsp;items-start&nbsp;justify-between&nbsp;gap-2"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="min-w-0&nbsp;space-y-1"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-sm&nbsp;font-bold&nbsp;text-slate-900&nbsp;truncate"&gt;${escapeHtml(p.name)}&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;class="text-[11px]&nbsp;text-slate-500"&gt;Cuota&nbsp;hoy:&nbsp;&lt;span&nbsp;class="font-bold&nbsp;text-slate-700"&gt;${formatMoneyFromCents(expectedCents)}&lt;/span&gt;${item.excludedCents&nbsp;&gt;&nbsp;0&nbsp;?&nbsp;`&nbsp;&lt;span&nbsp;class="text-emerald-600"&gt;(descontado&nbsp;${formatMoneyFromCents(item.excludedCents)})&lt;/span&gt;`&nbsp;:&nbsp;''}&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;${splitSummaryBadge}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;${splitSelector}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;a&nbsp;href="${waUrl}"&nbsp;target="_blank"&nbsp;rel="noopener"&nbsp;class="px-3&nbsp;py-1.5&nbsp;rounded-xl&nbsp;bg-emerald-50&nbsp;text-emerald-700&nbsp;text-[11px]&nbsp;font-bold&nbsp;flex&nbsp;items-center&nbsp;gap-1&nbsp;shrink-0"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;WhatsApp</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/a&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-4&nbsp;gap-1.5"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="setPaymentStatus('${state.selectedDate}',&nbsp;'${p.id}',&nbsp;'pago',&nbsp;${expected})"&nbsp;class="pill-btn&nbsp;${st&nbsp;===&nbsp;'pago'&nbsp;?&nbsp;'active-pago'&nbsp;:&nbsp;''}"&gt;Pagó&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="setPaymentStatus('${state.selectedDate}',&nbsp;'${p.id}',&nbsp;'tarde',&nbsp;${expected})"&nbsp;class="pill-btn&nbsp;${st&nbsp;===&nbsp;'tarde'&nbsp;?&nbsp;'active-tarde'&nbsp;:&nbsp;''}"&gt;Tarde&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="setPaymentStatus('${state.selectedDate}',&nbsp;'${p.id}',&nbsp;'parcial',&nbsp;${expected})"&nbsp;class="pill-btn&nbsp;${st&nbsp;===&nbsp;'parcial'&nbsp;?&nbsp;'active-parcial'&nbsp;:&nbsp;''}"&gt;Parcial&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;onclick="setPaymentStatus('${state.selectedDate}',&nbsp;'${p.id}',&nbsp;'falta',&nbsp;${expected})"&nbsp;class="pill-btn&nbsp;${st&nbsp;===&nbsp;'falta'&nbsp;?&nbsp;'active-falta'&nbsp;:&nbsp;''}"&gt;Falta&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="grid&nbsp;grid-cols-3&nbsp;gap-2"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;label&nbsp;class="block&nbsp;text-[10px]&nbsp;font-semibold&nbsp;text-slate-400&nbsp;mb-0.5"&gt;Pagado&nbsp;(S/)&lt;/label&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="number"&nbsp;step="0.01"&nbsp;min="0"&nbsp;value="${paidVal}"&nbsp;oninput="updatePaymentField('${state.selectedDate}',&nbsp;'${p.id}',&nbsp;'amountPaid',&nbsp;this.value)"&nbsp;class="w-full&nbsp;fintech-input&nbsp;px-2.5&nbsp;py-1.5&nbsp;text-xs&nbsp;font-bold"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="col-span-2"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;label&nbsp;class="block&nbsp;text-[10px]&nbsp;font-semibold&nbsp;text-slate-400&nbsp;mb-0.5"&gt;Nota&nbsp;/&nbsp;N°&nbsp;operación&lt;/label&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;input&nbsp;type="text"&nbsp;value="${escapeHtml(rec.note&nbsp;||&nbsp;'')}"&nbsp;oninput="updatePaymentField('${state.selectedDate}',&nbsp;'${p.id}',&nbsp;'note',&nbsp;this.value)"&nbsp;placeholder="Ej.&nbsp;Yape&nbsp;op&nbsp;123456"&nbsp;class="w-full&nbsp;fintech-input&nbsp;px-2.5&nbsp;py-1.5&nbsp;text-xs"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}).join('');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;GENERAR&nbsp;PDF&nbsp;EN&nbsp;TONOS&nbsp;AZULES</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;generatePDF()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;ensureTurnsLength();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;dates&nbsp;=&nbsp;generateBusinessDates(state.turns.length);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!state.players.length)&nbsp;return&nbsp;showToast('Agrega&nbsp;participantes&nbsp;primero');</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;rows&nbsp;=&nbsp;state.turns.map((t,&nbsp;i)&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;calc&nbsp;=&nbsp;getDayCalculation(dates[i]);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;bg&nbsp;=&nbsp;i&nbsp;%&nbsp;2&nbsp;===&nbsp;0&nbsp;?&nbsp;'#FFFFFF'&nbsp;:&nbsp;'#F8FAFC';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;return&nbsp;`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;tr&nbsp;style="background:${bg};"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;td&nbsp;style="padding:10px&nbsp;12px;border-bottom:1px&nbsp;solid&nbsp;#E2E8F0;font-weight:700;color:#1D4ED8;"&gt;#${i&nbsp;+&nbsp;1}&lt;/td&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;td&nbsp;style="padding:10px&nbsp;12px;border-bottom:1px&nbsp;solid&nbsp;#E2E8F0;color:#334155;"&gt;${formatDateNice(dates[i])}&lt;/td&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;td&nbsp;style="padding:10px&nbsp;12px;border-bottom:1px&nbsp;solid&nbsp;#E2E8F0;font-weight:600;color:#0F172A;"&gt;${escapeHtml(calc.turnInfo.title)}&lt;/td&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;td&nbsp;style="padding:10px&nbsp;12px;border-bottom:1px&nbsp;solid&nbsp;#E2E8F0;text-align:right;font-weight:700;color:#0F172A;"&gt;${formatMoneyFromCents(calc.netTotalCents)}&lt;/td&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/tr&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}).join('');</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;rulesFormatted&nbsp;=&nbsp;escapeHtml(state.config.reglas&nbsp;||&nbsp;DEFAULT_RULES).replace(/\n/g,&nbsp;'&lt;br&gt;');</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;win&nbsp;=&nbsp;window.open('',&nbsp;'_blank');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(!win)&nbsp;return&nbsp;showToast('Permite&nbsp;las&nbsp;ventanas&nbsp;emergentes&nbsp;para&nbsp;ver&nbsp;el&nbsp;PDF');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;win.document.write(`</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;!DOCTYPE&nbsp;html&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;html&nbsp;lang="es"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;head&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;meta&nbsp;charset="UTF-8"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;title&gt;${escapeHtml(state.config.nombre)}&nbsp;—&nbsp;Lista&nbsp;Oficial&lt;/title&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;style&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;body&nbsp;{&nbsp;font-family:&nbsp;'Segoe&nbsp;UI',&nbsp;system-ui,&nbsp;sans-serif;&nbsp;color:&nbsp;#0F172A;&nbsp;margin:&nbsp;0;&nbsp;padding:&nbsp;28px;&nbsp;background:&nbsp;#F1F5F9;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.sheet&nbsp;{&nbsp;max-width:&nbsp;720px;&nbsp;margin:&nbsp;0&nbsp;auto;&nbsp;background:&nbsp;#FFF;&nbsp;border-radius:&nbsp;16px;&nbsp;padding:&nbsp;28px;&nbsp;box-shadow:&nbsp;0&nbsp;10px&nbsp;30px&nbsp;rgba(15,23,42,0.08);&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.header&nbsp;{&nbsp;background:&nbsp;linear-gradient(135deg,&nbsp;#2563EB,&nbsp;#1D4ED8);&nbsp;color:&nbsp;#FFF;&nbsp;padding:&nbsp;20px&nbsp;24px;&nbsp;border-radius:&nbsp;12px;&nbsp;margin-bottom:&nbsp;20px;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;table&nbsp;{&nbsp;width:&nbsp;100%;&nbsp;border-collapse:&nbsp;collapse;&nbsp;font-size:&nbsp;13px;&nbsp;margin-bottom:&nbsp;20px;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;th&nbsp;{&nbsp;text-align:&nbsp;left;&nbsp;padding:&nbsp;10px&nbsp;12px;&nbsp;background:&nbsp;#EFF6FF;&nbsp;color:&nbsp;#1E40AF;&nbsp;font-size:&nbsp;11px;&nbsp;text-transform:&nbsp;uppercase;&nbsp;letter-spacing:&nbsp;0.05em;&nbsp;border-bottom:&nbsp;2px&nbsp;solid&nbsp;#BFDBFE;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.rules&nbsp;{&nbsp;background:&nbsp;#F8FAFC;&nbsp;border:&nbsp;1px&nbsp;solid&nbsp;#E2E8F0;&nbsp;border-radius:&nbsp;12px;&nbsp;padding:&nbsp;16px;&nbsp;font-size:&nbsp;12px;&nbsp;line-height:&nbsp;1.6;&nbsp;color:&nbsp;#334155;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;.print-btn&nbsp;{&nbsp;display:&nbsp;inline-block;&nbsp;margin-bottom:&nbsp;16px;&nbsp;padding:&nbsp;10px&nbsp;18px;&nbsp;background:&nbsp;#2563EB;&nbsp;color:&nbsp;#FFF;&nbsp;border:&nbsp;none;&nbsp;border-radius:&nbsp;10px;&nbsp;font-weight:&nbsp;700;&nbsp;cursor:&nbsp;pointer;&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;@media&nbsp;print&nbsp;{&nbsp;body&nbsp;{&nbsp;background:&nbsp;#FFF;&nbsp;padding:&nbsp;0;&nbsp;}&nbsp;.sheet&nbsp;{&nbsp;box-shadow:&nbsp;none;&nbsp;}&nbsp;.print-btn&nbsp;{&nbsp;display:&nbsp;none;&nbsp;}&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/style&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/head&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;body&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="sheet"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;button&nbsp;class="print-btn"&nbsp;onclick="window.print()"&gt;Imprimir&nbsp;/&nbsp;Guardar&nbsp;como&nbsp;PDF&lt;/button&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="header"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;h1&nbsp;style="margin:0;font-size:20px;"&gt;${escapeHtml(state.config.nombre)}&lt;/h1&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;p&nbsp;style="margin:6px&nbsp;0&nbsp;0;font-size:12px;opacity:0.9;"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;Inicio:&nbsp;${formatShortDDMM(state.config.fechaInicio)}&nbsp;&amp;nbsp;·&amp;nbsp;&nbsp;Pozo&nbsp;base:&nbsp;${formatMoneyFromCents(getTotalPotCents())}&nbsp;&amp;nbsp;·&amp;nbsp;&nbsp;Sin&nbsp;domingos${state.config.feriados.length&nbsp;?&nbsp;`&nbsp;ni&nbsp;feriados&nbsp;(${state.config.feriados.map(formatShortDDMM).join(',&nbsp;')})`&nbsp;:&nbsp;''}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/p&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;table&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;thead&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;tr&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;th&gt;Turno&lt;/th&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;th&gt;Fecha&lt;/th&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;th&gt;Participante&lt;/th&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;th&nbsp;style="text-align:right;"&gt;Neto&nbsp;a&nbsp;recibir&lt;/th&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/tr&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/thead&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;tbody&gt;${rows}&lt;/tbody&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/table&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;div&nbsp;class="rules"&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;strong&nbsp;style="color:#1E40AF;display:block;margin-bottom:6px;"&gt;REGLAS&nbsp;DE&nbsp;LA&nbsp;REDONDILLA&lt;/strong&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;${rulesFormatted}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/div&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/body&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/html&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;`);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;win.document.close();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;DATOS&nbsp;DE&nbsp;EJEMPLO&nbsp;(POZO&nbsp;BASE&nbsp;S/&nbsp;1,200)</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;loadSampleData()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.config.nombre&nbsp;=&nbsp;'Redondilla&nbsp;Diciembre';</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.config.fechaInicio&nbsp;=&nbsp;formatDateISO(new&nbsp;Date());</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.config.feriados&nbsp;=&nbsp;['2026-12-25'];</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;state.config.reglas&nbsp;=&nbsp;DEFAULT_RULES;</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;state.players&nbsp;=&nbsp;[</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;{&nbsp;id:&nbsp;'p1',&nbsp;name:&nbsp;'Daniela&nbsp;Vargas',&nbsp;phone:&nbsp;'51900000001',&nbsp;metodoPago:&nbsp;'Yape&nbsp;/&nbsp;Plin',&nbsp;cuenta:&nbsp;'900000001',&nbsp;titular:&nbsp;'Daniela&nbsp;V.',&nbsp;monto:&nbsp;100&nbsp;},</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;{&nbsp;id:&nbsp;'p2',&nbsp;name:&nbsp;'Alimer&nbsp;Adams',&nbsp;phone:&nbsp;'51900000002',&nbsp;metodoPago:&nbsp;'Yape',&nbsp;cuenta:&nbsp;'900000002',&nbsp;titular:&nbsp;'Alimer&nbsp;A.',&nbsp;monto:&nbsp;200&nbsp;},</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;{&nbsp;id:&nbsp;'p3',&nbsp;name:&nbsp;'Ricardo&nbsp;Vargas',&nbsp;phone:&nbsp;'51900000003',&nbsp;metodoPago:&nbsp;'BCP',&nbsp;cuenta:&nbsp;'191-12345678-0-11',&nbsp;titular:&nbsp;'Ricardo&nbsp;V.',&nbsp;monto:&nbsp;250&nbsp;},</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;{&nbsp;id:&nbsp;'p4',&nbsp;name:&nbsp;'Yeús&nbsp;Blanco',&nbsp;phone:&nbsp;'51900000004',&nbsp;metodoPago:&nbsp;'Plin',&nbsp;cuenta:&nbsp;'900000004',&nbsp;titular:&nbsp;'Yeis&nbsp;Blanco&nbsp;M.',&nbsp;monto:&nbsp;300&nbsp;},</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;{&nbsp;id:&nbsp;'p5',&nbsp;name:&nbsp;'José&nbsp;Maita',&nbsp;phone:&nbsp;'51900000005',&nbsp;metodoPago:&nbsp;'Interbank',&nbsp;cuenta:&nbsp;'200-300400500',&nbsp;titular:&nbsp;'José&nbsp;M.',&nbsp;monto:&nbsp;100&nbsp;},</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;{&nbsp;id:&nbsp;'p6',&nbsp;name:&nbsp;'Jecler&nbsp;Colina',&nbsp;phone:&nbsp;'51900000006',&nbsp;metodoPago:&nbsp;'Yape',&nbsp;cuenta:&nbsp;'900000006',&nbsp;titular:&nbsp;'Jecler&nbsp;C.',&nbsp;monto:&nbsp;150&nbsp;},</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;{&nbsp;id:&nbsp;'p7',&nbsp;name:&nbsp;'Luis&nbsp;Elías',&nbsp;phone:&nbsp;'51900000007',&nbsp;metodoPago:&nbsp;'Yape&nbsp;/&nbsp;Plin',&nbsp;cuenta:&nbsp;'900000007',&nbsp;titular:&nbsp;'Luis&nbsp;E.',&nbsp;monto:&nbsp;50&nbsp;},</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;{&nbsp;id:&nbsp;'p8',&nbsp;name:&nbsp;'Orlando&nbsp;Quintero',&nbsp;phone:&nbsp;'51900000008',&nbsp;metodoPago:&nbsp;'BBVA',&nbsp;cuenta:&nbsp;'0011-0123-0100',&nbsp;titular:&nbsp;'Orlando&nbsp;Q.',&nbsp;monto:&nbsp;50&nbsp;}</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;];</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;ensureTurnsLength();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;allSlots&nbsp;=&nbsp;getAllSlots();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;d1&nbsp;=&nbsp;allSlots.find(s&nbsp;=&gt;&nbsp;s.playerId&nbsp;===&nbsp;'p1');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;half1&nbsp;=&nbsp;allSlots.find(s&nbsp;=&gt;&nbsp;s.playerId&nbsp;===&nbsp;'p7'&nbsp;&amp;&amp;&nbsp;s.isHalf);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;const&nbsp;half2&nbsp;=&nbsp;allSlots.find(s&nbsp;=&gt;&nbsp;s.playerId&nbsp;===&nbsp;'p8'&nbsp;&amp;&amp;&nbsp;s.isHalf);</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(d1)&nbsp;state.turns[0]&nbsp;=&nbsp;{&nbsp;slot1:&nbsp;d1.slotId,&nbsp;slot2:&nbsp;''&nbsp;};</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;if&nbsp;(half1&nbsp;&amp;&amp;&nbsp;half2)&nbsp;state.turns[1]&nbsp;=&nbsp;{&nbsp;slot1:&nbsp;half1.slotId,&nbsp;slot2:&nbsp;half2.slotId&nbsp;};</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;saveState();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderAll();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;showToast('Ejemplo&nbsp;cargado&nbsp;(Pozo&nbsp;base&nbsp;S/&nbsp;1,200)');</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;RENDER&nbsp;GENERAL</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;//&nbsp;=========================================================</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;function&nbsp;renderAll()&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderInicio();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderJugadores();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderCalendario();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;}</span>
+</div><br><div align="left">
+ <span style="font-size:16">&nbsp;window.addEventListener('DOMContentLoaded',&nbsp;()&nbsp;=&gt;&nbsp;{</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;loadState();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;ensureTurnsLength();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;renderAll();</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;});</span>
+</div><div align="left">
+ <span style="font-size:16">&nbsp;&lt;/script&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&lt;/body&gt;</span>
+</div><div align="left">
+ <span style="font-size:16">&lt;/html&gt;</span>
+</div><br><p></p></body></html>
